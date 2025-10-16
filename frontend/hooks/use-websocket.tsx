@@ -23,7 +23,10 @@ export function useWebSocket(
   const searchParams = useSearchParams();
   const session_uuid = searchParams.get("id");
   const [socket, setSocket] = useState<WebSocket | null>(null);
+  const [reconnectAttempts, setReconnectAttempts] = useState(0);
   const { dispatch } = useAppContext();
+  const maxReconnectAttempts = 5;
+  const reconnectDelay = 3000; // 3 seconds
 
   const connectWebSocket = () => {
     dispatch({
@@ -42,16 +45,21 @@ export function useWebSocket(
       wsPayload["session_uuid"] = session_uuid;
     }
     const params = new URLSearchParams(wsPayload);
+    // Convert HTTP/HTTPS URL to WS/WSS protocol
+    const apiUrl = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8000';
+    const wsUrl = apiUrl.replace(/^http/, 'ws');
     const ws = new WebSocket(
-      `${process.env.NEXT_PUBLIC_API_URL}/ws?${params.toString()}`
+      `${wsUrl}/ws?${params.toString()}`
     );
 
     ws.onopen = () => {
       console.log("WebSocket connection established");
+      setReconnectAttempts(0); // Reset reconnect attempts on successful connection
       dispatch({
         type: "SET_WS_CONNECTION_STATE",
         payload: WebSocketConnectionState.CONNECTED,
       });
+      toast.success("已连接到服务器");
       // Request workspace info immediately after connection
       ws.send(
         JSON.stringify({
@@ -101,6 +109,26 @@ export function useWebSocket(
     }
 
     socket.send(JSON.stringify(payload));
+    return true;
+  };
+
+  useEffect(() => {
+    // Only connect if we have a device ID AND we're not viewing a session history
+    if (deviceId && !isReplayMode) {
+      connectWebSocket();
+    }
+
+    // Clean up the WebSocket connection when the component unmounts
+    return () => {
+      if (socket) {
+        socket.close();
+      }
+    };
+  }, [deviceId, isReplayMode]);
+
+  return { socket, connectWebSocket, sendMessage };
+}
+  socket.send(JSON.stringify(payload));
     return true;
   };
 

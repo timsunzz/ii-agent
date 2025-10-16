@@ -10,6 +10,8 @@
 [![GAIA Benchmark](https://img.shields.io/badge/GAIA-Benchmark-green)](https://ii-agent-gaia.ii.inc/)
 [<img src="https://devin.ai/assets/deepwiki-badge.png" alt="Ask DeepWiki.com" height="20"/>](https://deepwiki.com/Intelligent-Internet/ii-agent)
 
+English | [简体中文](README_CN.md)
+
 </div>
 
 II-Agent is an open-source intelligent assistant designed to streamline and enhance workflows across multiple domains. It represents a significant advancement in how we interact with technology—shifting from passive tools to intelligent systems capable of independently executing complex tasks.
@@ -71,7 +73,25 @@ You can view the full traces of some samples here: [GAIA Benchmark Traces](https
 
 ## Installation
 
-### Docker Installation (Recommended)
+### Quick Setup (Recommended)
+
+We provide an interactive setup script to help you get started quickly:
+
+```bash
+git clone https://github.com/Intelligent-Internet/ii-agent.git
+cd ii-agent
+chmod +x setup.sh
+./setup.sh
+```
+
+The setup script will:
+- Check Docker installation
+- Create environment files from templates
+- Guide you through API key configuration
+- Set up the workspace directory
+- Verify port availability
+
+### Docker Installation (Manual)
 
 1. Clone the repository
 2. Set up the environment as mentioned in the above step
