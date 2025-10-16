@@ -92,6 +92,14 @@ chmod +x start.sh
 GOOGLE_APPLICATION_CREDENTIALS=absolute-path-to-credential ./start.sh
 ```
 
+(Note) If you are developing locally without Docker and run into a SQLite error like "unable to open database file" during tests or startup, ensure the storage directory exists. From v0.1.0+ the default path is `~/.ii_agent`. You can override via environment variables:
+
+```bash
+export II_AGENT_FILE_STORE_PATH=~/.ii_agent
+# or provide a full DB URL
+export II_AGENT_DATABASE_URL=sqlite:////absolute/path/to/ii_agent.db
+```
+
 
 
 (Optional) You can fill Google API credentials to connect to google drive. Press enter to skip these steps

@@ -1,0 +1,427 @@
+..........................xx...........FFFFFFFFFFFFFFFFFFF               [100%]
+=================================== FAILURES ===================================
+______________________________ test_view_command _______________________________
+
+tmp_path = PosixPath('/tmp/pytest-of-ubuntu/pytest-0/test_view_command0')
+
+    @pytest.mark.asyncio
+    async def test_view_command(tmp_path):
+        # Setup
+        workspace_manager = build_ws_manager(tmp_path)
+        test_file = tmp_path / "test.txt"
+        test_file.write_text("line1\nline2\nline3")
+    
+>       tool = StrReplaceEditorTool(
+            workspace_manager=workspace_manager,
+            ignore_indentation_for_str_replace=False,
+        )
+E       TypeError: StrReplaceEditorTool.__init__() got an unexpected keyword argument 'ignore_indentation_for_str_replace'
+
+tests/tools/test_str_replace_tool.py:25: TypeError
+_____________________________ test_view_directory ______________________________
+
+tmp_path = PosixPath('/tmp/pytest-of-ubuntu/pytest-0/test_view_directory0')
+
+    @pytest.mark.asyncio
+    async def test_view_directory(tmp_path):
+        # Setup
+        workspace_manager = build_ws_manager(tmp_path)
+        test_dir = tmp_path / "test_dir"
+        test_dir.mkdir()
+        (test_dir / "file1.txt").write_text("content1")
+        (test_dir / "file2.txt").write_text("content2")
+        (test_dir / "subdir").mkdir()
+        (test_dir / "subdir" / "file3.txt").write_text("content3")
+    
+>       tool = StrReplaceEditorTool(
+            workspace_manager=workspace_manager,
+            ignore_indentation_for_str_replace=False,
+        )
+E       TypeError: StrReplaceEditorTool.__init__() got an unexpected keyword argument 'ignore_indentation_for_str_replace'
+
+tests/tools/test_str_replace_tool.py:64: TypeError
+___________________________ test_view_invalid_range ____________________________
+
+tmp_path = PosixPath('/tmp/pytest-of-ubuntu/pytest-0/test_view_invalid_range0')
+
+    @pytest.mark.asyncio
+    async def test_view_invalid_range(tmp_path):
+        # Setup
+        workspace_manager = build_ws_manager(tmp_path)
+        test_file = tmp_path / "test.txt"
+        test_file.write_text("line1\nline2\nline3")
+    
+>       tool = StrReplaceEditorTool(
+            workspace_manager=workspace_manager,
+            ignore_indentation_for_str_replace=False,
+        )
+E       TypeError: StrReplaceEditorTool.__init__() got an unexpected keyword argument 'ignore_indentation_for_str_replace'
+
+tests/tools/test_str_replace_tool.py:95: TypeError
+_____________________________ test_create_command ______________________________
+
+tmp_path = PosixPath('/tmp/pytest-of-ubuntu/pytest-0/test_create_command0')
+
+    @pytest.mark.asyncio
+    async def test_create_command(tmp_path):
+        # Setup
+        workspace_manager = build_ws_manager(tmp_path)
+        test_file = tmp_path / "new.txt"
+    
+>       tool = StrReplaceEditorTool(
+            workspace_manager=workspace_manager,
+            ignore_indentation_for_str_replace=False,
+        )
+E       TypeError: StrReplaceEditorTool.__init__() got an unexpected keyword argument 'ignore_indentation_for_str_replace'
+
+tests/tools/test_str_replace_tool.py:119: TypeError
+____________________________ test_create_with_error ____________________________
+
+mock_write = <MagicMock name='write_text' id='140650793159040'>
+tmp_path = PosixPath('/tmp/pytest-of-ubuntu/pytest-0/test_create_with_error0')
+
+    @patch("pathlib.Path.write_text")
+    @pytest.mark.asyncio
+    async def test_create_with_error(mock_write, tmp_path):
+        mock_write.side_effect = PermissionError("Permission denied")
+>       tool = StrReplaceEditorTool(
+            workspace_manager=build_ws_manager(tmp_path),
+            ignore_indentation_for_str_replace=False,
+        )
+E       TypeError: StrReplaceEditorTool.__init__() got an unexpected keyword argument 'ignore_indentation_for_str_replace'
+
+tests/tools/test_str_replace_tool.py:157: TypeError
+___________________________ test_str_replace_command ___________________________
+
+tmp_path = PosixPath('/tmp/pytest-of-ubuntu/pytest-0/test_str_replace_command0')
+
+    @pytest.mark.asyncio
+    async def test_str_replace_command(tmp_path):
+        # Setup
+        workspace_manager = build_ws_manager(tmp_path)
+        test_file = tmp_path / "test.txt"
+        test_file.write_text("line1\nline2\nline3")
+    
+>       tool = StrReplaceEditorTool(
+            workspace_manager=workspace_manager,
+            ignore_indentation_for_str_replace=False,
+        )
+E       TypeError: StrReplaceEditorTool.__init__() got an unexpected keyword argument 'ignore_indentation_for_str_replace'
+
+tests/tools/test_str_replace_tool.py:174: TypeError
+_________________________ test_str_replace_edge_cases __________________________
+
+tmp_path = PosixPath('/tmp/pytest-of-ubuntu/pytest-0/test_str_replace_edge_cases0')
+
+    @pytest.mark.asyncio
+    async def test_str_replace_edge_cases(tmp_path):
+        workspace_manager = build_ws_manager(tmp_path)
+        test_file = tmp_path / "test.txt"
+        test_file.write_text("line1\nline2\nline3")
+    
+>       tool = StrReplaceEditorTool(
+            workspace_manager=workspace_manager,
+            ignore_indentation_for_str_replace=False,
+        )
+E       TypeError: StrReplaceEditorTool.__init__() got an unexpected keyword argument 'ignore_indentation_for_str_replace'
+
+tests/tools/test_str_replace_tool.py:236: TypeError
+_____________________________ test_insert_command ______________________________
+
+tmp_path = PosixPath('/tmp/pytest-of-ubuntu/pytest-0/test_insert_command0')
+
+    @pytest.mark.asyncio
+    async def test_insert_command(tmp_path):
+        # Setup
+        workspace_manager = build_ws_manager(tmp_path)
+        test_file = tmp_path / "test.txt"
+        test_file.write_text("line1\nline2\nline3")
+    
+>       tool = StrReplaceEditorTool(
+            workspace_manager=workspace_manager,
+            ignore_indentation_for_str_replace=False,
+        )
+E       TypeError: StrReplaceEditorTool.__init__() got an unexpected keyword argument 'ignore_indentation_for_str_replace'
+
+tests/tools/test_str_replace_tool.py:277: TypeError
+____________________________ test_insert_edge_cases ____________________________
+
+tmp_path = PosixPath('/tmp/pytest-of-ubuntu/pytest-0/test_insert_edge_cases0')
+
+    @pytest.mark.asyncio
+    async def test_insert_edge_cases(tmp_path):
+        workspace_manager = build_ws_manager(tmp_path)
+        test_file = tmp_path / "test.txt"
+        test_file.write_text("line1\nline2\nline3")
+    
+>       tool = StrReplaceEditorTool(
+            workspace_manager=workspace_manager,
+            ignore_indentation_for_str_replace=False,
+        )
+E       TypeError: StrReplaceEditorTool.__init__() got an unexpected keyword argument 'ignore_indentation_for_str_replace'
+
+tests/tools/test_str_replace_tool.py:326: TypeError
+____________________________ test_undo_edit_command ____________________________
+
+tmp_path = PosixPath('/tmp/pytest-of-ubuntu/pytest-0/test_undo_edit_command0')
+
+    @pytest.mark.asyncio
+    async def test_undo_edit_command(tmp_path):
+        # Setup
+        workspace_manager = build_ws_manager(tmp_path)
+        test_file = tmp_path / "test.txt"
+        test_file.write_text("line1\nline2\nline3")
+    
+>       tool = StrReplaceEditorTool(
+            workspace_manager=workspace_manager,
+            ignore_indentation_for_str_replace=False,
+        )
+E       TypeError: StrReplaceEditorTool.__init__() got an unexpected keyword argument 'ignore_indentation_for_str_replace'
+
+tests/tools/test_str_replace_tool.py:379: TypeError
+________________________ test_multiple_undo_operations _________________________
+
+tmp_path = PosixPath('/tmp/pytest-of-ubuntu/pytest-0/test_multiple_undo_operations0')
+
+    @pytest.mark.asyncio
+    async def test_multiple_undo_operations(tmp_path):
+        workspace_manager = build_ws_manager(tmp_path)
+        test_file = tmp_path / "test.txt"
+        test_file.write_text("original")
+    
+>       tool = StrReplaceEditorTool(
+            workspace_manager=workspace_manager,
+            ignore_indentation_for_str_replace=False,
+        )
+E       TypeError: StrReplaceEditorTool.__init__() got an unexpected keyword argument 'ignore_indentation_for_str_replace'
+
+tests/tools/test_str_replace_tool.py:412: TypeError
+_____________________________ test_invalid_command _____________________________
+
+tmp_path = PosixPath('/tmp/pytest-of-ubuntu/pytest-0/test_invalid_command0')
+
+    @pytest.mark.asyncio
+    async def test_invalid_command(tmp_path):
+        workspace_manager = build_ws_manager(tmp_path)
+        test_file = tmp_path / "test.py"
+        test_file.write_text("test")
+>       tool = StrReplaceEditorTool(
+            workspace_manager=workspace_manager,
+            ignore_indentation_for_str_replace=False,
+        )
+E       TypeError: StrReplaceEditorTool.__init__() got an unexpected keyword argument 'ignore_indentation_for_str_replace'
+
+tests/tools/test_str_replace_tool.py:450: TypeError
+___________________________ test_tool_start_message ____________________________
+
+    def test_tool_start_message():
+>       tool = StrReplaceEditorTool(
+            workspace_manager=MagicMock(),
+            ignore_indentation_for_str_replace=False,
+        )
+E       TypeError: StrReplaceEditorTool.__init__() got an unexpected keyword argument 'ignore_indentation_for_str_replace'
+
+tests/tools/test_str_replace_tool.py:460: TypeError
+______________________ test_str_replace_with_indentation _______________________
+
+tmp_path = PosixPath('/tmp/pytest-of-ubuntu/pytest-0/test_str_replace_with_indentat0')
+
+    @pytest.mark.asyncio
+    async def test_str_replace_with_indentation(tmp_path):
+        # Setup
+        workspace_manager = build_ws_manager(tmp_path)
+        test_file = tmp_path / "test_indentation.py"
+    
+        # Create a file with indented code
+        test_file.write_text(
+            """def main():
+        if True:
+            print("Hello")
+            if True:
+                print("World")
+            print("End")
+    """
+        )
+    
+>       tool = StrReplaceEditorTool(
+            workspace_manager=workspace_manager,
+            ignore_indentation_for_str_replace=True,
+        )
+E       TypeError: StrReplaceEditorTool.__init__() got an unexpected keyword argument 'ignore_indentation_for_str_replace'
+
+tests/tools/test_str_replace_tool.py:485: TypeError
+______________ test_str_replace_with_different_indentation_levels ______________
+
+tmp_path = PosixPath('/tmp/pytest-of-ubuntu/pytest-0/test_str_replace_with_differen0')
+
+    @pytest.mark.asyncio
+    async def test_str_replace_with_different_indentation_levels(tmp_path):
+        # Setup
+        workspace_manager = build_ws_manager(tmp_path)
+        test_file = tmp_path / "test_multi_indent.py"
+    
+        # Create a file with multiple indentation levels
+        test_file.write_text(
+            """def function():
+        # Level 1
+        if condition_1:
+            # Level 2
+            for item in items:
+                # Level 3
+                if condition_2:
+                    # Level 4
+                    process(item)
+                else:
+                    skip(item)
+    """
+        )
+    
+>       tool = StrReplaceEditorTool(
+            workspace_manager=workspace_manager,
+            ignore_indentation_for_str_replace=True,
+        )
+E       TypeError: StrReplaceEditorTool.__init__() got an unexpected keyword argument 'ignore_indentation_for_str_replace'
+
+tests/tools/test_str_replace_tool.py:529: TypeError
+___________________ test_str_replace_with_mixed_indentation ____________________
+
+tmp_path = PosixPath('/tmp/pytest-of-ubuntu/pytest-0/test_str_replace_with_mixed_in0')
+
+    @pytest.mark.asyncio
+    async def test_str_replace_with_mixed_indentation(tmp_path):
+        # Setup
+        workspace_manager = build_ws_manager(tmp_path)
+        test_file = tmp_path / "test_mixed_indent.py"
+    
+        # Create a file with mixed tabs and spaces
+        test_file.write_text(
+            """def mixed_indentation():
+        # 4 spaces
+        if condition:
+            # 8 spaces
+            value = compute()
+    
+            # Still 8 spaces
+            if value > threshold:
+                # 12 spaces
+                return value
+    """
+        )
+    
+>       tool = StrReplaceEditorTool(
+            workspace_manager=workspace_manager,
+            ignore_indentation_for_str_replace=True,
+        )
+E       TypeError: StrReplaceEditorTool.__init__() got an unexpected keyword argument 'ignore_indentation_for_str_replace'
+
+tests/tools/test_str_replace_tool.py:579: TypeError
+___________________ test_str_replace_indentation_edge_cases ____________________
+
+tmp_path = PosixPath('/tmp/pytest-of-ubuntu/pytest-0/test_str_replace_indentation_e0')
+
+    @pytest.mark.asyncio
+    async def test_str_replace_indentation_edge_cases(tmp_path):
+        # Setup
+        workspace_manager = build_ws_manager(tmp_path)
+        test_file = tmp_path / "test_indent_edge.py"
+    
+        # Create a file with some edge cases
+        test_file.write_text(
+            """def edge_cases():
+        # Empty lines between code
+    
+        if condition:
+    
+            print("Has empty line before")
+    
+        # Inconsistent indentation
+        if another_condition:
+          print("Two spaces")
+            print("Four spaces")
+              print("Six spaces")
+    """
+        )
+    
+>       tool = StrReplaceEditorTool(
+            workspace_manager=workspace_manager,
+            ignore_indentation_for_str_replace=True,
+        )
+E       TypeError: StrReplaceEditorTool.__init__() got an unexpected keyword argument 'ignore_indentation_for_str_replace'
+
+tests/tools/test_str_replace_tool.py:626: TypeError
+_____________ test_str_replace_no_match_after_indentation_attempts _____________
+
+tmp_path = PosixPath('/tmp/pytest-of-ubuntu/pytest-0/test_str_replace_no_match_afte0')
+
+    @pytest.mark.asyncio
+    async def test_str_replace_no_match_after_indentation_attempts(tmp_path):
+        # Setup
+        workspace_manager = build_ws_manager(tmp_path)
+        test_file = tmp_path / "test_no_match.py"
+    
+        test_file.write_text(
+            """def no_match():
+        print("This is some code")
+        if condition:
+            print("More code")
+    """
+        )
+    
+>       tool = StrReplaceEditorTool(
+            workspace_manager=workspace_manager,
+            ignore_indentation_for_str_replace=True,
+        )
+E       TypeError: StrReplaceEditorTool.__init__() got an unexpected keyword argument 'ignore_indentation_for_str_replace'
+
+tests/tools/test_str_replace_tool.py:681: TypeError
+________________________ test_str_replace_empty_old_str ________________________
+
+tmp_path = PosixPath('/tmp/pytest-of-ubuntu/pytest-0/test_str_replace_empty_old_str0')
+
+    @pytest.mark.asyncio
+    async def test_str_replace_empty_old_str(tmp_path):
+        workspace_manager = build_ws_manager(tmp_path)
+        test_file = tmp_path / "test.txt"
+    
+>       tool = StrReplaceEditorTool(
+            workspace_manager=workspace_manager,
+            ignore_indentation_for_str_replace=False,
+        )
+E       TypeError: StrReplaceEditorTool.__init__() got an unexpected keyword argument 'ignore_indentation_for_str_replace'
+
+tests/tools/test_str_replace_tool.py:708: TypeError
+=============================== warnings summary ===============================
+<frozen importlib._bootstrap>:488
+<frozen importlib._bootstrap>:488
+  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+
+<frozen importlib._bootstrap>:488
+<frozen importlib._bootstrap>:488
+  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+
+<frozen importlib._bootstrap>:488
+  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/tools/test_str_replace_tool.py::test_view_command - TypeError: S...
+FAILED tests/tools/test_str_replace_tool.py::test_view_directory - TypeError:...
+FAILED tests/tools/test_str_replace_tool.py::test_view_invalid_range - TypeEr...
+FAILED tests/tools/test_str_replace_tool.py::test_create_command - TypeError:...
+FAILED tests/tools/test_str_replace_tool.py::test_create_with_error - TypeErr...
+FAILED tests/tools/test_str_replace_tool.py::test_str_replace_command - TypeE...
+FAILED tests/tools/test_str_replace_tool.py::test_str_replace_edge_cases - Ty...
+FAILED tests/tools/test_str_replace_tool.py::test_insert_command - TypeError:...
+FAILED tests/tools/test_str_replace_tool.py::test_insert_edge_cases - TypeErr...
+FAILED tests/tools/test_str_replace_tool.py::test_undo_edit_command - TypeErr...
+FAILED tests/tools/test_str_replace_tool.py::test_multiple_undo_operations - ...
+FAILED tests/tools/test_str_replace_tool.py::test_invalid_command - TypeError...
+FAILED tests/tools/test_str_replace_tool.py::test_tool_start_message - TypeEr...
+FAILED tests/tools/test_str_replace_tool.py::test_str_replace_with_indentation
+FAILED tests/tools/test_str_replace_tool.py::test_str_replace_with_different_indentation_levels
+FAILED tests/tools/test_str_replace_tool.py::test_str_replace_with_mixed_indentation
+FAILED tests/tools/test_str_replace_tool.py::test_str_replace_indentation_edge_cases
+FAILED tests/tools/test_str_replace_tool.py::test_str_replace_no_match_after_indentation_attempts
+FAILED tests/tools/test_str_replace_tool.py::test_str_replace_empty_old_str
+19 failed, 37 passed, 2 xfailed, 5 warnings in 16.81s
+<sys>:0: DeprecationWarning: builtin type swigvarlink has no __module__ attribute

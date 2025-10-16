@@ -27,6 +27,25 @@ def run_migrations():
         raise
 
 
+def _ensure_db_directory_exists():
+    """Ensure the directory for the SQLite DB exists to avoid OperationalError."""
+    try:
+        db_url = load_ii_agent_config().database_url
+        # Only handle sqlite URLs of the form sqlite:////abs/path/db.sqlite or sqlite:///rel/path
+        if db_url and db_url.startswith("sqlite:///"):
+            path = db_url.replace("sqlite:///", "", 1)
+            try:
+                # If it's a relative path, resolve to absolute
+                db_path = Path(path).expanduser().resolve()
+            except Exception:
+                db_path = Path(path).expanduser()
+            db_dir = db_path.parent
+            db_dir.mkdir(parents=True, exist_ok=True)
+    except Exception:
+        # Best-effort; let SQLAlchemy raise a precise error later if needed
+        pass
+
+_ensure_db_directory_exists()
 run_migrations()
 
 engine = create_engine(

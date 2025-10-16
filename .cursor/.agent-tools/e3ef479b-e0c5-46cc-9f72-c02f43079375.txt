@@ -1,0 +1,880 @@
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: pip in /home/ubuntu/.local/lib/python3.13/site-packages (25.2)
+Requirement already satisfied: setuptools in /home/ubuntu/.local/lib/python3.13/site-packages (80.9.0)
+Requirement already satisfied: wheel in /usr/lib/python3/dist-packages (0.45.1)
+Defaulting to user installation because normal site-packages is not writeable
+Obtaining file:///workspace
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Getting requirements to build editable: started
+  Getting requirements to build editable: finished with status 'done'
+  Installing backend dependencies: started
+  Installing backend dependencies: finished with status 'done'
+  Preparing editable metadata (pyproject.toml): started
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+Collecting alembic>=1.16.1 (from ii-agent==0.1.0)
+  Downloading alembic-1.17.0-py3-none-any.whl.metadata (7.2 kB)
+Collecting anthropic>=0.50.0 (from anthropic[vertex]>=0.50.0->ii-agent==0.1.0)
+  Downloading anthropic-0.70.0-py3-none-any.whl.metadata (28 kB)
+Collecting dataclasses-json>=0.6.7 (from ii-agent==0.1.0)
+  Downloading dataclasses_json-0.6.7-py3-none-any.whl.metadata (25 kB)
+Collecting docker>=7.1.0 (from ii-agent==0.1.0)
+  Downloading docker-7.1.0-py3-none-any.whl.metadata (3.8 kB)
+Collecting duckduckgo-search>=8.0.1 (from ii-agent==0.1.0)
+  Downloading duckduckgo_search-8.1.1-py3-none-any.whl.metadata (16 kB)
+Collecting e2b-code-interpreter==1.2.0b5 (from ii-agent==0.1.0)
+  Downloading e2b_code_interpreter-1.2.0b5-py3-none-any.whl.metadata (2.6 kB)
+Collecting fastapi>=0.115.12 (from ii-agent==0.1.0)
+  Downloading fastapi-0.119.0-py3-none-any.whl.metadata (28 kB)
+Collecting google-cloud-aiplatform>=1.90.0 (from ii-agent==0.1.0)
+  Downloading google_cloud_aiplatform-1.121.0-py2.py3-none-any.whl.metadata (43 kB)
+Collecting google-genai>=1.14.0 (from ii-agent==0.1.0)
+  Downloading google_genai-1.45.0-py3-none-any.whl.metadata (45 kB)
+Collecting ii-researcher>=0.1.5 (from ii-agent==0.1.0)
+  Downloading ii_researcher-0.1.5-py3-none-any.whl.metadata (22 kB)
+Collecting jsonschema>=4.23.0 (from ii-agent==0.1.0)
+  Downloading jsonschema-4.25.1-py3-none-any.whl.metadata (7.6 kB)
+Collecting mammoth>=1.9.0 (from ii-agent==0.1.0)
+  Downloading mammoth-1.11.0-py2.py3-none-any.whl.metadata (26 kB)
+Collecting markdownify>=1.1.0 (from ii-agent==0.1.0)
+  Downloading markdownify-1.2.0-py3-none-any.whl.metadata (9.9 kB)
+Collecting openai>=1.68.2 (from ii-agent==0.1.0)
+  Downloading openai-2.3.0-py3-none-any.whl.metadata (29 kB)
+Collecting pandas>=2.2.3 (from ii-agent==0.1.0)
+  Downloading pandas-2.3.3-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (91 kB)
+Collecting pathvalidate>=3.2.3 (from ii-agent==0.1.0)
+  Downloading pathvalidate-3.3.1-py3-none-any.whl.metadata (12 kB)
+Collecting pdfminer-six>=20250506 (from ii-agent==0.1.0)
+  Downloading pdfminer_six-20250506-py3-none-any.whl.metadata (4.2 kB)
+Collecting pexpect>=4.9.0 (from ii-agent==0.1.0)
+  Downloading pexpect-4.9.0-py2.py3-none-any.whl.metadata (2.5 kB)
+Collecting pillow>=11.2.1 (from ii-agent==0.1.0)
+  Downloading pillow-12.0.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (8.8 kB)
+Requirement already satisfied: pip>=25.1.1 in /home/ubuntu/.local/lib/python3.13/site-packages (from ii-agent==0.1.0) (25.2)
+Collecting playwright>=1.52.0 (from ii-agent==0.1.0)
+  Downloading playwright-1.55.0-py3-none-manylinux1_x86_64.whl.metadata (3.5 kB)
+Collecting prompt-toolkit>=3.0.51 (from ii-agent==0.1.0)
+  Downloading prompt_toolkit-3.0.52-py3-none-any.whl.metadata (6.4 kB)
+Collecting puremagic>=1.29 (from ii-agent==0.1.0)
+  Downloading puremagic-2.0.0b4-py3-none-any.whl.metadata (5.1 kB)
+Collecting pydub>=0.25.1 (from ii-agent==0.1.0)
+  Downloading pydub-0.25.1-py2.py3-none-any.whl.metadata (1.4 kB)
+Collecting pymupdf>=1.25.5 (from ii-agent==0.1.0)
+  Downloading pymupdf-1.26.5-cp39-abi3-manylinux_2_28_x86_64.whl.metadata (3.4 kB)
+Collecting pytest>=8.3.5 (from ii-agent==0.1.0)
+  Downloading pytest-8.4.2-py3-none-any.whl.metadata (7.7 kB)
+Collecting python-dotenv>=1.1.0 (from ii-agent==0.1.0)
+  Downloading python_dotenv-1.1.1-py3-none-any.whl.metadata (24 kB)
+Collecting python-pptx>=1.0.2 (from ii-agent==0.1.0)
+  Downloading python_pptx-1.0.2-py3-none-any.whl.metadata (2.5 kB)
+Collecting rich==13.7.1 (from ii-agent==0.1.0)
+  Downloading rich-13.7.1-py3-none-any.whl.metadata (18 kB)
+Collecting speechrecognition>=3.14.2 (from ii-agent==0.1.0)
+  Downloading speechrecognition-3.14.3-py3-none-any.whl.metadata (30 kB)
+Collecting tavily-python>=0.7.2 (from ii-agent==0.1.0)
+  Downloading tavily_python-0.7.12-py3-none-any.whl.metadata (7.5 kB)
+Collecting tenacity>=9.1.2 (from ii-agent==0.1.0)
+  Downloading tenacity-9.1.2-py3-none-any.whl.metadata (1.2 kB)
+Collecting termcolor>=3.0.1 (from ii-agent==0.1.0)
+  Downloading termcolor-3.1.0-py3-none-any.whl.metadata (6.4 kB)
+Collecting uvicorn<0.30.0,>=0.29.0 (from uvicorn[standard]<0.30.0,>=0.29.0->ii-agent==0.1.0)
+  Downloading uvicorn-0.29.0-py3-none-any.whl.metadata (6.3 kB)
+Collecting youtube-transcript-api>=1.0.3 (from ii-agent==0.1.0)
+  Downloading youtube_transcript_api-1.2.3-py3-none-any.whl.metadata (24 kB)
+Collecting datasets>=3.6.0 (from ii-agent==0.1.0)
+  Downloading datasets-4.2.0-py3-none-any.whl.metadata (18 kB)
+Collecting huggingface-hub>=0.31.1 (from ii-agent==0.1.0)
+  Downloading huggingface_hub-1.0.0rc6-py3-none-any.whl.metadata (14 kB)
+Collecting sqlalchemy>=2.0.0 (from ii-agent==0.1.0)
+  Downloading sqlalchemy-2.0.44-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (9.5 kB)
+Collecting attrs>=21.3.0 (from e2b-code-interpreter==1.2.0b5->ii-agent==0.1.0)
+  Downloading attrs-25.4.0-py3-none-any.whl.metadata (10 kB)
+Collecting e2b==1.2.0b5 (from e2b-code-interpreter==1.2.0b5->ii-agent==0.1.0)
+  Downloading e2b-1.2.0b5-py3-none-any.whl.metadata (2.6 kB)
+Collecting httpx<1.0.0,>=0.20.0 (from e2b-code-interpreter==1.2.0b5->ii-agent==0.1.0)
+  Downloading httpx-0.28.1-py3-none-any.whl.metadata (7.1 kB)
+Collecting httpcore<2.0.0,>=1.0.5 (from e2b==1.2.0b5->e2b-code-interpreter==1.2.0b5->ii-agent==0.1.0)
+  Downloading httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+Collecting packaging>=24.1 (from e2b==1.2.0b5->e2b-code-interpreter==1.2.0b5->ii-agent==0.1.0)
+  Using cached packaging-25.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting protobuf<6.0.0,>=3.20.0 (from e2b==1.2.0b5->e2b-code-interpreter==1.2.0b5->ii-agent==0.1.0)
+  Downloading protobuf-5.29.5-cp38-abi3-manylinux2014_x86_64.whl.metadata (592 bytes)
+Collecting python-dateutil>=2.8.2 (from e2b==1.2.0b5->e2b-code-interpreter==1.2.0b5->ii-agent==0.1.0)
+  Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl.metadata (8.4 kB)
+Collecting typing-extensions>=4.1.0 (from e2b==1.2.0b5->e2b-code-interpreter==1.2.0b5->ii-agent==0.1.0)
+  Downloading typing_extensions-4.15.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting markdown-it-py>=2.2.0 (from rich==13.7.1->ii-agent==0.1.0)
+  Downloading markdown_it_py-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Requirement already satisfied: pygments<3.0.0,>=2.13.0 in /usr/lib/python3/dist-packages (from rich==13.7.1->ii-agent==0.1.0) (2.18.0)
+Collecting certifi (from httpcore<2.0.0,>=1.0.5->e2b==1.2.0b5->e2b-code-interpreter==1.2.0b5->ii-agent==0.1.0)
+  Downloading certifi-2025.10.5-py3-none-any.whl.metadata (2.5 kB)
+Collecting h11>=0.16 (from httpcore<2.0.0,>=1.0.5->e2b==1.2.0b5->e2b-code-interpreter==1.2.0b5->ii-agent==0.1.0)
+  Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+Collecting anyio (from httpx<1.0.0,>=0.20.0->e2b-code-interpreter==1.2.0b5->ii-agent==0.1.0)
+  Downloading anyio-4.11.0-py3-none-any.whl.metadata (4.1 kB)
+Collecting idna (from httpx<1.0.0,>=0.20.0->e2b-code-interpreter==1.2.0b5->ii-agent==0.1.0)
+  Downloading idna-3.11-py3-none-any.whl.metadata (8.4 kB)
+Collecting click>=7.0 (from uvicorn<0.30.0,>=0.29.0->uvicorn[standard]<0.30.0,>=0.29.0->ii-agent==0.1.0)
+  Downloading click-8.3.0-py3-none-any.whl.metadata (2.6 kB)
+Collecting httptools>=0.5.0 (from uvicorn[standard]<0.30.0,>=0.29.0->ii-agent==0.1.0)
+  Downloading httptools-0.7.1-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (3.5 kB)
+Requirement already satisfied: pyyaml>=5.1 in /usr/lib/python3/dist-packages (from uvicorn[standard]<0.30.0,>=0.29.0->ii-agent==0.1.0) (6.0.2)
+Collecting uvloop!=0.15.0,!=0.15.1,>=0.14.0 (from uvicorn[standard]<0.30.0,>=0.29.0->ii-agent==0.1.0)
+  Downloading uvloop-0.21.0-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.9 kB)
+Collecting watchfiles>=0.13 (from uvicorn[standard]<0.30.0,>=0.29.0->ii-agent==0.1.0)
+  Downloading watchfiles-1.1.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.9 kB)
+Collecting websockets>=10.4 (from uvicorn[standard]<0.30.0,>=0.29.0->ii-agent==0.1.0)
+  Downloading websockets-15.0.1-cp313-cp313-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (6.8 kB)
+Collecting Mako (from alembic>=1.16.1->ii-agent==0.1.0)
+  Downloading mako-1.3.10-py3-none-any.whl.metadata (2.9 kB)
+Collecting distro<2,>=1.7.0 (from anthropic>=0.50.0->anthropic[vertex]>=0.50.0->ii-agent==0.1.0)
+  Downloading distro-1.9.0-py3-none-any.whl.metadata (6.8 kB)
+Collecting docstring-parser<1,>=0.15 (from anthropic>=0.50.0->anthropic[vertex]>=0.50.0->ii-agent==0.1.0)
+  Downloading docstring_parser-0.17.0-py3-none-any.whl.metadata (3.5 kB)
+Collecting jiter<1,>=0.4.0 (from anthropic>=0.50.0->anthropic[vertex]>=0.50.0->ii-agent==0.1.0)
+  Downloading jiter-0.11.0-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (5.2 kB)
+Collecting pydantic<3,>=1.9.0 (from anthropic>=0.50.0->anthropic[vertex]>=0.50.0->ii-agent==0.1.0)
+  Downloading pydantic-2.12.2-py3-none-any.whl.metadata (85 kB)
+Collecting sniffio (from anthropic>=0.50.0->anthropic[vertex]>=0.50.0->ii-agent==0.1.0)
+  Downloading sniffio-1.3.1-py3-none-any.whl.metadata (3.9 kB)
+Collecting annotated-types>=0.6.0 (from pydantic<3,>=1.9.0->anthropic>=0.50.0->anthropic[vertex]>=0.50.0->ii-agent==0.1.0)
+  Downloading annotated_types-0.7.0-py3-none-any.whl.metadata (15 kB)
+Collecting pydantic-core==2.41.4 (from pydantic<3,>=1.9.0->anthropic>=0.50.0->anthropic[vertex]>=0.50.0->ii-agent==0.1.0)
+  Downloading pydantic_core-2.41.4-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (7.3 kB)
+Collecting typing-inspection>=0.4.2 (from pydantic<3,>=1.9.0->anthropic>=0.50.0->anthropic[vertex]>=0.50.0->ii-agent==0.1.0)
+  Downloading typing_inspection-0.4.2-py3-none-any.whl.metadata (2.6 kB)
+Collecting google-auth<3,>=2 (from google-auth[requests]<3,>=2; extra == "vertex"->anthropic[vertex]>=0.50.0->ii-agent==0.1.0)
+  Downloading google_auth-2.41.1-py2.py3-none-any.whl.metadata (6.6 kB)
+Collecting cachetools<7.0,>=2.0.0 (from google-auth<3,>=2->google-auth[requests]<3,>=2; extra == "vertex"->anthropic[vertex]>=0.50.0->ii-agent==0.1.0)
+  Downloading cachetools-6.2.1-py3-none-any.whl.metadata (5.5 kB)
+Collecting pyasn1-modules>=0.2.1 (from google-auth<3,>=2->google-auth[requests]<3,>=2; extra == "vertex"->anthropic[vertex]>=0.50.0->ii-agent==0.1.0)
+  Downloading pyasn1_modules-0.4.2-py3-none-any.whl.metadata (3.5 kB)
+Collecting rsa<5,>=3.1.4 (from google-auth<3,>=2->google-auth[requests]<3,>=2; extra == "vertex"->anthropic[vertex]>=0.50.0->ii-agent==0.1.0)
+  Downloading rsa-4.9.1-py3-none-any.whl.metadata (5.6 kB)
+Collecting requests<3.0.0,>=2.20.0 (from google-auth[requests]<3,>=2; extra == "vertex"->anthropic[vertex]>=0.50.0->ii-agent==0.1.0)
+  Downloading requests-2.32.5-py3-none-any.whl.metadata (4.9 kB)
+Collecting charset_normalizer<4,>=2 (from requests<3.0.0,>=2.20.0->google-auth[requests]<3,>=2; extra == "vertex"->anthropic[vertex]>=0.50.0->ii-agent==0.1.0)
+  Downloading charset_normalizer-3.4.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (37 kB)
+Collecting urllib3<3,>=1.21.1 (from requests<3.0.0,>=2.20.0->google-auth[requests]<3,>=2; extra == "vertex"->anthropic[vertex]>=0.50.0->ii-agent==0.1.0)
+  Downloading urllib3-2.5.0-py3-none-any.whl.metadata (6.5 kB)
+Collecting pyasn1>=0.1.3 (from rsa<5,>=3.1.4->google-auth<3,>=2->google-auth[requests]<3,>=2; extra == "vertex"->anthropic[vertex]>=0.50.0->ii-agent==0.1.0)
+  Downloading pyasn1-0.6.1-py3-none-any.whl.metadata (8.4 kB)
+Collecting marshmallow<4.0.0,>=3.18.0 (from dataclasses-json>=0.6.7->ii-agent==0.1.0)
+  Downloading marshmallow-3.26.1-py3-none-any.whl.metadata (7.3 kB)
+Collecting typing-inspect<1,>=0.4.0 (from dataclasses-json>=0.6.7->ii-agent==0.1.0)
+  Downloading typing_inspect-0.9.0-py3-none-any.whl.metadata (1.5 kB)
+Collecting mypy-extensions>=0.3.0 (from typing-inspect<1,>=0.4.0->dataclasses-json>=0.6.7->ii-agent==0.1.0)
+  Downloading mypy_extensions-1.1.0-py3-none-any.whl.metadata (1.1 kB)
+Collecting filelock (from datasets>=3.6.0->ii-agent==0.1.0)
+  Downloading filelock-3.20.0-py3-none-any.whl.metadata (2.1 kB)
+Collecting numpy>=1.17 (from datasets>=3.6.0->ii-agent==0.1.0)
+  Downloading numpy-2.3.4-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+Collecting pyarrow>=21.0.0 (from datasets>=3.6.0->ii-agent==0.1.0)
+  Downloading pyarrow-21.0.0-cp313-cp313-manylinux_2_28_x86_64.whl.metadata (3.3 kB)
+Collecting dill<0.4.1,>=0.3.0 (from datasets>=3.6.0->ii-agent==0.1.0)
+  Downloading dill-0.4.0-py3-none-any.whl.metadata (10 kB)
+Collecting tqdm>=4.66.3 (from datasets>=3.6.0->ii-agent==0.1.0)
+  Downloading tqdm-4.67.1-py3-none-any.whl.metadata (57 kB)
+Collecting xxhash (from datasets>=3.6.0->ii-agent==0.1.0)
+  Downloading xxhash-3.6.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (13 kB)
+Collecting multiprocess<0.70.17 (from datasets>=3.6.0->ii-agent==0.1.0)
+  Downloading multiprocess-0.70.16-py312-none-any.whl.metadata (7.2 kB)
+Collecting fsspec<=2025.9.0,>=2023.1.0 (from fsspec[http]<=2025.9.0,>=2023.1.0->datasets>=3.6.0->ii-agent==0.1.0)
+  Downloading fsspec-2025.9.0-py3-none-any.whl.metadata (10 kB)
+Collecting aiohttp!=4.0.0a0,!=4.0.0a1 (from fsspec[http]<=2025.9.0,>=2023.1.0->datasets>=3.6.0->ii-agent==0.1.0)
+  Downloading aiohttp-3.13.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (8.1 kB)
+Collecting typer-slim (from huggingface-hub>=0.31.1->ii-agent==0.1.0)
+  Downloading typer_slim-0.19.2-py3-none-any.whl.metadata (16 kB)
+Collecting hf-xet<2.0.0,>=1.1.3 (from huggingface-hub>=0.31.1->ii-agent==0.1.0)
+  Downloading hf_xet-1.1.10-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.7 kB)
+Collecting aiohappyeyeballs>=2.5.0 (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2025.9.0,>=2023.1.0->datasets>=3.6.0->ii-agent==0.1.0)
+  Downloading aiohappyeyeballs-2.6.1-py3-none-any.whl.metadata (5.9 kB)
+Collecting aiosignal>=1.4.0 (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2025.9.0,>=2023.1.0->datasets>=3.6.0->ii-agent==0.1.0)
+  Downloading aiosignal-1.4.0-py3-none-any.whl.metadata (3.7 kB)
+Collecting frozenlist>=1.1.1 (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2025.9.0,>=2023.1.0->datasets>=3.6.0->ii-agent==0.1.0)
+  Downloading frozenlist-1.8.0-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (20 kB)
+Collecting multidict<7.0,>=4.5 (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2025.9.0,>=2023.1.0->datasets>=3.6.0->ii-agent==0.1.0)
+  Downloading multidict-6.7.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (5.3 kB)
+Collecting propcache>=0.2.0 (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2025.9.0,>=2023.1.0->datasets>=3.6.0->ii-agent==0.1.0)
+  Downloading propcache-0.4.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (13 kB)
+Collecting yarl<2.0,>=1.17.0 (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2025.9.0,>=2023.1.0->datasets>=3.6.0->ii-agent==0.1.0)
+  Downloading yarl-1.22.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (75 kB)
+Collecting primp>=0.15.0 (from duckduckgo-search>=8.0.1->ii-agent==0.1.0)
+  Downloading primp-0.15.0-cp38-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (13 kB)
+Collecting lxml>=5.3.0 (from duckduckgo-search>=8.0.1->ii-agent==0.1.0)
+  Downloading lxml-6.0.2-cp313-cp313-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl.metadata (3.6 kB)
+Collecting starlette<0.49.0,>=0.40.0 (from fastapi>=0.115.12->ii-agent==0.1.0)
+  Downloading starlette-0.48.0-py3-none-any.whl.metadata (6.3 kB)
+Collecting google-api-core!=2.0.*,!=2.1.*,!=2.2.*,!=2.3.*,!=2.4.*,!=2.5.*,!=2.6.*,!=2.7.*,<3.0.0,>=1.34.1 (from google-api-core[grpc]!=2.0.*,!=2.1.*,!=2.2.*,!=2.3.*,!=2.4.*,!=2.5.*,!=2.6.*,!=2.7.*,<3.0.0,>=1.34.1->google-cloud-aiplatform>=1.90.0->ii-agent==0.1.0)
+  Downloading google_api_core-2.26.0-py3-none-any.whl.metadata (3.2 kB)
+Collecting proto-plus<2.0.0,>=1.22.3 (from google-cloud-aiplatform>=1.90.0->ii-agent==0.1.0)
+  Downloading proto_plus-1.26.1-py3-none-any.whl.metadata (2.2 kB)
+Collecting google-cloud-storage<3.0.0,>=1.32.0 (from google-cloud-aiplatform>=1.90.0->ii-agent==0.1.0)
+  Downloading google_cloud_storage-2.19.0-py2.py3-none-any.whl.metadata (9.1 kB)
+Collecting google-cloud-bigquery!=3.20.0,<4.0.0,>=1.15.0 (from google-cloud-aiplatform>=1.90.0->ii-agent==0.1.0)
+  Downloading google_cloud_bigquery-3.38.0-py3-none-any.whl.metadata (8.0 kB)
+Collecting google-cloud-resource-manager<3.0.0,>=1.3.3 (from google-cloud-aiplatform>=1.90.0->ii-agent==0.1.0)
+  Downloading google_cloud_resource_manager-1.14.2-py3-none-any.whl.metadata (9.6 kB)
+Collecting shapely<3.0.0 (from google-cloud-aiplatform>=1.90.0->ii-agent==0.1.0)
+  Downloading shapely-2.1.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.8 kB)
+Collecting googleapis-common-protos<2.0.0,>=1.56.2 (from google-api-core!=2.0.*,!=2.1.*,!=2.2.*,!=2.3.*,!=2.4.*,!=2.5.*,!=2.6.*,!=2.7.*,<3.0.0,>=1.34.1->google-api-core[grpc]!=2.0.*,!=2.1.*,!=2.2.*,!=2.3.*,!=2.4.*,!=2.5.*,!=2.6.*,!=2.7.*,<3.0.0,>=1.34.1->google-cloud-aiplatform>=1.90.0->ii-agent==0.1.0)
+  Downloading googleapis_common_protos-1.70.0-py3-none-any.whl.metadata (9.3 kB)
+Collecting grpcio<2.0.0,>=1.33.2 (from google-api-core[grpc]!=2.0.*,!=2.1.*,!=2.2.*,!=2.3.*,!=2.4.*,!=2.5.*,!=2.6.*,!=2.7.*,<3.0.0,>=1.34.1->google-cloud-aiplatform>=1.90.0->ii-agent==0.1.0)
+  Downloading grpcio-1.76.0rc1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (3.7 kB)
+Collecting grpcio-status<2.0.0,>=1.33.2 (from google-api-core[grpc]!=2.0.*,!=2.1.*,!=2.2.*,!=2.3.*,!=2.4.*,!=2.5.*,!=2.6.*,!=2.7.*,<3.0.0,>=1.34.1->google-cloud-aiplatform>=1.90.0->ii-agent==0.1.0)
+  Downloading grpcio_status-1.76.0rc1-py3-none-any.whl.metadata (1.1 kB)
+Collecting google-cloud-core<3.0.0,>=2.4.1 (from google-cloud-bigquery!=3.20.0,<4.0.0,>=1.15.0->google-cloud-aiplatform>=1.90.0->ii-agent==0.1.0)
+  Downloading google_cloud_core-2.4.3-py2.py3-none-any.whl.metadata (2.7 kB)
+Collecting google-resumable-media<3.0.0,>=2.0.0 (from google-cloud-bigquery!=3.20.0,<4.0.0,>=1.15.0->google-cloud-aiplatform>=1.90.0->ii-agent==0.1.0)
+  Downloading google_resumable_media-2.7.2-py2.py3-none-any.whl.metadata (2.2 kB)
+Collecting grpc-google-iam-v1<1.0.0,>=0.14.0 (from google-cloud-resource-manager<3.0.0,>=1.3.3->google-cloud-aiplatform>=1.90.0->ii-agent==0.1.0)
+  Downloading grpc_google_iam_v1-0.14.3-py3-none-any.whl.metadata (9.2 kB)
+Collecting google-crc32c<2.0dev,>=1.0 (from google-cloud-storage<3.0.0,>=1.32.0->google-cloud-aiplatform>=1.90.0->ii-agent==0.1.0)
+  Downloading google_crc32c-1.7.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (2.3 kB)
+INFO: pip is looking at multiple versions of grpcio-status to determine which version is compatible with other requirements. This could take a while.
+Collecting grpcio-status<2.0.0,>=1.33.2 (from google-api-core[grpc]!=2.0.*,!=2.1.*,!=2.2.*,!=2.3.*,!=2.4.*,!=2.5.*,!=2.6.*,!=2.7.*,<3.0.0,>=1.34.1->google-cloud-aiplatform>=1.90.0->ii-agent==0.1.0)
+  Downloading grpcio_status-1.75.1-py3-none-any.whl.metadata (1.1 kB)
+  Downloading grpcio_status-1.75.0-py3-none-any.whl.metadata (1.1 kB)
+  Downloading grpcio_status-1.75.0rc1-py3-none-any.whl.metadata (1.1 kB)
+  Downloading grpcio_status-1.74.0-py3-none-any.whl.metadata (1.1 kB)
+  Downloading grpcio_status-1.74.0rc1-py3-none-any.whl.metadata (1.1 kB)
+  Downloading grpcio_status-1.73.1-py3-none-any.whl.metadata (1.1 kB)
+  Downloading grpcio_status-1.73.0-py3-none-any.whl.metadata (1.1 kB)
+INFO: pip is still looking at multiple versions of grpcio-status to determine which version is compatible with other requirements. This could take a while.
+  Downloading grpcio_status-1.73.0rc1-py3-none-any.whl.metadata (1.1 kB)
+  Downloading grpcio_status-1.72.2-py3-none-any.whl.metadata (1.1 kB)
+  Downloading grpcio_status-1.72.1-py3-none-any.whl.metadata (1.1 kB)
+  Downloading grpcio_status-1.72.0rc1-py3-none-any.whl.metadata (1.1 kB)
+  Downloading grpcio_status-1.71.2-py3-none-any.whl.metadata (1.1 kB)
+Collecting six>=1.5 (from python-dateutil>=2.8.2->e2b==1.2.0b5->e2b-code-interpreter==1.2.0b5->ii-agent==0.1.0)
+  Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+Collecting baml-py==0.77.0 (from ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading baml_py-0.77.0-cp38-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (334 bytes)
+Collecting bs4>=0.0.2 (from ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading bs4-0.0.2-py2.py3-none-any.whl.metadata (411 bytes)
+Collecting readability-lxml>=0.8.1 (from ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading readability_lxml-0.8.4.1-py3-none-any.whl.metadata (4.0 kB)
+Collecting colorama>=0.4.6 (from ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+Collecting langchain-community>=0.3.18 (from ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading langchain_community-1.0.0a1-py3-none-any.whl.metadata (3.1 kB)
+Collecting yt-dlp>=2025.2.19 (from ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading yt_dlp-2025.10.15.232824.dev0-py3-none-any.whl.metadata (175 kB)
+Collecting langchain-openai>=0.3.7 (from ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading langchain_openai-1.0.0a4-py3-none-any.whl.metadata (2.4 kB)
+Collecting markdown>=3.7 (from ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading markdown-3.9-py3-none-any.whl.metadata (5.1 kB)
+Collecting clean-text>=0.6.0 (from clean-text[gpl]>=0.6.0->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading clean_text-0.6.0-py3-none-any.whl.metadata (6.6 kB)
+Collecting litellm>=1.63.6 (from litellm[proxy]>=1.63.6->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading litellm-1.78.2-py3-none-any.whl.metadata (42 kB)
+Collecting baml-cli>=0.1.0 (from ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading baml_cli-0.1.0-py3-none-any.whl.metadata (513 bytes)
+Collecting beautifulsoup4 (from bs4>=0.0.2->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading beautifulsoup4-4.14.2-py3-none-any.whl.metadata (3.8 kB)
+Collecting emoji<2.0.0,>=1.0.0 (from clean-text>=0.6.0->clean-text[gpl]>=0.6.0->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading emoji-1.7.0.tar.gz (175 kB)
+  Preparing metadata (setup.py): started
+  Preparing metadata (setup.py): finished with status 'done'
+Collecting ftfy<7.0,>=6.0 (from clean-text>=0.6.0->clean-text[gpl]>=0.6.0->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading ftfy-6.3.1-py3-none-any.whl.metadata (7.3 kB)
+Collecting wcwidth (from ftfy<7.0,>=6.0->clean-text>=0.6.0->clean-text[gpl]>=0.6.0->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading wcwidth-0.2.14-py2.py3-none-any.whl.metadata (15 kB)
+Collecting unidecode<2.0.0,>=1.1.1 (from clean-text[gpl]>=0.6.0->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading Unidecode-1.4.0-py3-none-any.whl.metadata (13 kB)
+Collecting jsonschema-specifications>=2023.03.6 (from jsonschema>=4.23.0->ii-agent==0.1.0)
+  Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata (2.9 kB)
+Collecting referencing>=0.28.4 (from jsonschema>=4.23.0->ii-agent==0.1.0)
+  Downloading referencing-0.37.0-py3-none-any.whl.metadata (2.8 kB)
+Collecting rpds-py>=0.7.1 (from jsonschema>=4.23.0->ii-agent==0.1.0)
+  Downloading rpds_py-0.27.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.2 kB)
+Collecting langchain-core<2.0.0,>=1.0.0a8 (from langchain-community>=0.3.18->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading langchain_core-1.0.0rc1-py3-none-any.whl.metadata (3.4 kB)
+Collecting langchain-text-splitters<2.0.0,>=1.0.0a1 (from langchain-community>=0.3.18->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading langchain_text_splitters-1.0.0a1-py3-none-any.whl.metadata (1.9 kB)
+Collecting langchain-classic<2.0.0,>=1.0.0a1 (from langchain-community>=0.3.18->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading langchain_classic-1.0.0a1-py3-none-any.whl.metadata (6.2 kB)
+Collecting pydantic-settings<3.0.0,>=2.10.1 (from langchain-community>=0.3.18->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading pydantic_settings-2.11.0-py3-none-any.whl.metadata (3.4 kB)
+Collecting langsmith<1.0.0,>=0.1.125 (from langchain-community>=0.3.18->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading langsmith-0.4.37-py3-none-any.whl.metadata (14 kB)
+Collecting httpx-sse<1.0.0,>=0.4.0 (from langchain-community>=0.3.18->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading httpx_sse-0.4.3-py3-none-any.whl.metadata (9.7 kB)
+Collecting jsonpatch<2.0.0,>=1.33.0 (from langchain-core<2.0.0,>=1.0.0a8->langchain-community>=0.3.18->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading jsonpatch-1.33-py2.py3-none-any.whl.metadata (3.0 kB)
+Collecting jsonpointer>=1.9 (from jsonpatch<2.0.0,>=1.33.0->langchain-core<2.0.0,>=1.0.0a8->langchain-community>=0.3.18->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading jsonpointer-3.0.0-py2.py3-none-any.whl.metadata (2.3 kB)
+Collecting orjson>=3.9.14 (from langsmith<1.0.0,>=0.1.125->langchain-community>=0.3.18->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading orjson-3.11.3-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (41 kB)
+Collecting requests-toolbelt>=1.0.0 (from langsmith<1.0.0,>=0.1.125->langchain-community>=0.3.18->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading requests_toolbelt-1.0.0-py2.py3-none-any.whl.metadata (14 kB)
+Collecting zstandard>=0.23.0 (from langsmith<1.0.0,>=0.1.125->langchain-community>=0.3.18->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading zstandard-0.25.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (3.3 kB)
+Collecting greenlet>=1 (from sqlalchemy>=2.0.0->ii-agent==0.1.0)
+  Downloading greenlet-3.2.4-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (4.1 kB)
+Collecting tiktoken<1.0.0,>=0.7.0 (from langchain-openai>=0.3.7->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading tiktoken-0.12.0-cp313-cp313-manylinux_2_28_x86_64.whl.metadata (6.7 kB)
+Collecting regex>=2022.1.18 (from tiktoken<1.0.0,>=0.7.0->langchain-openai>=0.3.7->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading regex-2025.9.18-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (40 kB)
+Collecting fastuuid>=0.13.0 (from litellm>=1.63.6->litellm[proxy]>=1.63.6->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading fastuuid-0.13.5-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (1.0 kB)
+Collecting importlib-metadata>=6.8.0 (from litellm>=1.63.6->litellm[proxy]>=1.63.6->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading importlib_metadata-8.7.0-py3-none-any.whl.metadata (4.8 kB)
+Collecting jinja2<4.0.0,>=3.1.2 (from litellm>=1.63.6->litellm[proxy]>=1.63.6->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting tokenizers (from litellm>=1.63.6->litellm[proxy]>=1.63.6->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading tokenizers-0.22.1-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (6.8 kB)
+Collecting MarkupSafe>=2.0 (from jinja2<4.0.0,>=3.1.2->litellm>=1.63.6->litellm[proxy]>=1.63.6->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading markupsafe-3.0.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+Collecting zipp>=3.20 (from importlib-metadata>=6.8.0->litellm>=1.63.6->litellm[proxy]>=1.63.6->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading zipp-3.23.0-py3-none-any.whl.metadata (3.6 kB)
+Collecting PyJWT<3.0.0,>=2.8.0 (from litellm[proxy]>=1.63.6->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading PyJWT-2.10.1-py3-none-any.whl.metadata (4.0 kB)
+Collecting apscheduler<4.0.0,>=3.10.4 (from litellm[proxy]>=1.63.6->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading APScheduler-3.11.0-py3-none-any.whl.metadata (6.4 kB)
+Collecting azure-identity<2.0.0,>=1.15.0 (from litellm[proxy]>=1.63.6->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading azure_identity-1.25.1-py3-none-any.whl.metadata (88 kB)
+Collecting azure-storage-blob<13.0.0,>=12.25.1 (from litellm[proxy]>=1.63.6->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading azure_storage_blob-12.27.0-py3-none-any.whl.metadata (26 kB)
+Collecting backoff (from litellm[proxy]>=1.63.6->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading backoff-2.2.1-py3-none-any.whl.metadata (14 kB)
+Collecting boto3==1.36.0 (from litellm[proxy]>=1.63.6->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading boto3-1.36.0-py3-none-any.whl.metadata (6.6 kB)
+Collecting cryptography (from litellm[proxy]>=1.63.6->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading cryptography-46.0.3-cp311-abi3-manylinux_2_34_x86_64.whl.metadata (5.7 kB)
+Collecting fastapi>=0.115.12 (from ii-agent==0.1.0)
+  Downloading fastapi-0.115.14-py3-none-any.whl.metadata (27 kB)
+Collecting fastapi-sso<0.17.0,>=0.16.0 (from litellm[proxy]>=1.63.6->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading fastapi_sso-0.16.0-py3-none-any.whl.metadata (7.0 kB)
+Collecting gunicorn<24.0.0,>=23.0.0 (from litellm[proxy]>=1.63.6->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading gunicorn-23.0.0-py3-none-any.whl.metadata (4.4 kB)
+Collecting litellm-enterprise==0.1.20 (from litellm[proxy]>=1.63.6->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading litellm_enterprise-0.1.20-py3-none-any.whl.metadata (1.3 kB)
+Collecting litellm-proxy-extras==0.2.27 (from litellm[proxy]>=1.63.6->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading litellm_proxy_extras-0.2.27-py3-none-any.whl.metadata (1.3 kB)
+Collecting mcp<2.0.0,>=1.10.0 (from litellm[proxy]>=1.63.6->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading mcp-1.17.0-py3-none-any.whl.metadata (80 kB)
+Collecting polars<2.0.0,>=1.31.0 (from litellm[proxy]>=1.63.6->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading polars-1.34.0-py3-none-any.whl.metadata (10 kB)
+Collecting pynacl<2.0.0,>=1.5.0 (from litellm[proxy]>=1.63.6->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading pynacl-1.6.0-cp38-abi3-manylinux_2_34_x86_64.whl.metadata (9.4 kB)
+Collecting python-multipart<0.0.19,>=0.0.18 (from litellm[proxy]>=1.63.6->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading python_multipart-0.0.18-py3-none-any.whl.metadata (1.8 kB)
+Collecting rq (from litellm[proxy]>=1.63.6->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading rq-2.6.0-py3-none-any.whl.metadata (10 kB)
+Collecting websockets>=10.4 (from uvicorn[standard]<0.30.0,>=0.29.0->ii-agent==0.1.0)
+  Downloading websockets-13.1-cp313-cp313-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (6.8 kB)
+Collecting botocore<1.37.0,>=1.36.0 (from boto3==1.36.0->litellm[proxy]>=1.63.6->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading botocore-1.36.26-py3-none-any.whl.metadata (5.7 kB)
+Collecting jmespath<2.0.0,>=0.7.1 (from boto3==1.36.0->litellm[proxy]>=1.63.6->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading jmespath-1.0.1-py3-none-any.whl.metadata (7.6 kB)
+Collecting s3transfer<0.12.0,>=0.11.0 (from boto3==1.36.0->litellm[proxy]>=1.63.6->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading s3transfer-0.11.5-py3-none-any.whl.metadata (1.7 kB)
+Collecting tzlocal>=3.0 (from apscheduler<4.0.0,>=3.10.4->litellm[proxy]>=1.63.6->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading tzlocal-5.3.1-py3-none-any.whl.metadata (7.6 kB)
+Collecting azure-core>=1.31.0 (from azure-identity<2.0.0,>=1.15.0->litellm[proxy]>=1.63.6->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading azure_core-1.36.0-py3-none-any.whl.metadata (47 kB)
+Collecting msal>=1.30.0 (from azure-identity<2.0.0,>=1.15.0->litellm[proxy]>=1.63.6->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading msal-1.34.0-py3-none-any.whl.metadata (11 kB)
+Collecting msal-extensions>=1.2.0 (from azure-identity<2.0.0,>=1.15.0->litellm[proxy]>=1.63.6->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading msal_extensions-1.3.1-py3-none-any.whl.metadata (7.8 kB)
+Collecting isodate>=0.6.1 (from azure-storage-blob<13.0.0,>=12.25.1->litellm[proxy]>=1.63.6->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading isodate-0.7.2-py3-none-any.whl.metadata (11 kB)
+Collecting starlette<0.47.0,>=0.40.0 (from fastapi>=0.115.12->ii-agent==0.1.0)
+  Downloading starlette-0.46.2-py3-none-any.whl.metadata (6.2 kB)
+Collecting oauthlib>=3.1.0 (from fastapi-sso<0.17.0,>=0.16.0->litellm[proxy]>=1.63.6->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading oauthlib-3.3.1-py3-none-any.whl.metadata (7.9 kB)
+Collecting sse-starlette>=1.6.1 (from mcp<2.0.0,>=1.10.0->litellm[proxy]>=1.63.6->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading sse_starlette-3.0.2-py3-none-any.whl.metadata (11 kB)
+INFO: pip is looking at multiple versions of mcp to determine which version is compatible with other requirements. This could take a while.
+Collecting mcp<2.0.0,>=1.10.0 (from litellm[proxy]>=1.63.6->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading mcp-1.16.0-py3-none-any.whl.metadata (80 kB)
+  Downloading mcp-1.15.0-py3-none-any.whl.metadata (80 kB)
+  Downloading mcp-1.14.1-py3-none-any.whl.metadata (75 kB)
+  Downloading mcp-1.14.0-py3-none-any.whl.metadata (75 kB)
+  Downloading mcp-1.13.1-py3-none-any.whl.metadata (74 kB)
+  Downloading mcp-1.13.0-py3-none-any.whl.metadata (68 kB)
+  Downloading mcp-1.12.4-py3-none-any.whl.metadata (68 kB)
+Collecting polars-runtime-32==1.34.0 (from polars<2.0.0,>=1.31.0->litellm[proxy]>=1.63.6->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading polars_runtime_32-1.34.0-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (1.5 kB)
+Collecting cffi>=1.4.1 (from pynacl<2.0.0,>=1.5.0->litellm[proxy]>=1.63.6->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading cffi-2.0.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.6 kB)
+INFO: pip is looking at multiple versions of s3transfer to determine which version is compatible with other requirements. This could take a while.
+Collecting s3transfer<0.12.0,>=0.11.0 (from boto3==1.36.0->litellm[proxy]>=1.63.6->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading s3transfer-0.11.4-py3-none-any.whl.metadata (1.7 kB)
+  Downloading s3transfer-0.11.3-py3-none-any.whl.metadata (1.7 kB)
+Collecting pycparser (from cffi>=1.4.1->pynacl<2.0.0,>=1.5.0->litellm[proxy]>=1.63.6->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading pycparser-2.23-py3-none-any.whl.metadata (993 bytes)
+Collecting lxml_html_clean (from lxml[html-clean]>=5.3.1->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading lxml_html_clean-0.4.3-py3-none-any.whl.metadata (2.3 kB)
+Collecting cobble<0.2,>=0.1.3 (from mammoth>=1.9.0->ii-agent==0.1.0)
+  Downloading cobble-0.1.4-py3-none-any.whl.metadata (2.7 kB)
+Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich==13.7.1->ii-agent==0.1.0)
+  Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+Collecting soupsieve>1.2 (from beautifulsoup4->bs4>=0.0.2->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading soupsieve-2.8-py3-none-any.whl.metadata (4.6 kB)
+Collecting pytz>=2020.1 (from pandas>=2.2.3->ii-agent==0.1.0)
+  Downloading pytz-2025.2-py2.py3-none-any.whl.metadata (22 kB)
+Collecting tzdata>=2022.7 (from pandas>=2.2.3->ii-agent==0.1.0)
+  Downloading tzdata-2025.2-py2.py3-none-any.whl.metadata (1.4 kB)
+Collecting ptyprocess>=0.5 (from pexpect>=4.9.0->ii-agent==0.1.0)
+  Downloading ptyprocess-0.7.0-py2.py3-none-any.whl.metadata (1.3 kB)
+Collecting pyee<14,>=13 (from playwright>=1.52.0->ii-agent==0.1.0)
+  Downloading pyee-13.0.0-py3-none-any.whl.metadata (2.9 kB)
+Collecting email-validator>=2.0.0 (from pydantic[email]>=1.8.0->fastapi-sso<0.17.0,>=0.16.0->litellm[proxy]>=1.63.6->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading email_validator-2.3.0-py3-none-any.whl.metadata (26 kB)
+Collecting dnspython>=2.0.0 (from email-validator>=2.0.0->pydantic[email]>=1.8.0->fastapi-sso<0.17.0,>=0.16.0->litellm[proxy]>=1.63.6->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading dnspython-2.8.0-py3-none-any.whl.metadata (5.7 kB)
+Collecting iniconfig>=1 (from pytest>=8.3.5->ii-agent==0.1.0)
+  Downloading iniconfig-2.1.0-py3-none-any.whl.metadata (2.7 kB)
+Collecting pluggy<2,>=1.5 (from pytest>=8.3.5->ii-agent==0.1.0)
+  Using cached pluggy-1.6.0-py3-none-any.whl.metadata (4.8 kB)
+Collecting XlsxWriter>=0.5.7 (from python-pptx>=1.0.2->ii-agent==0.1.0)
+  Downloading xlsxwriter-3.2.9-py3-none-any.whl.metadata (2.7 kB)
+Collecting chardet (from readability-lxml>=0.8.1->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading chardet-5.2.0-py3-none-any.whl.metadata (3.4 kB)
+Collecting cssselect (from readability-lxml>=0.8.1->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading cssselect-1.3.0-py3-none-any.whl.metadata (2.6 kB)
+Collecting standard-aifc (from speechrecognition>=3.14.2->ii-agent==0.1.0)
+  Downloading standard_aifc-3.13.0-py3-none-any.whl.metadata (969 bytes)
+Collecting audioop-lts (from speechrecognition>=3.14.2->ii-agent==0.1.0)
+  Downloading audioop_lts-0.2.2-cp313-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (2.0 kB)
+Collecting defusedxml<0.8.0,>=0.7.1 (from youtube-transcript-api>=1.0.3->ii-agent==0.1.0)
+  Downloading defusedxml-0.7.1-py2.py3-none-any.whl.metadata (32 kB)
+Collecting croniter (from rq->litellm[proxy]>=1.63.6->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading croniter-6.0.0-py2.py3-none-any.whl.metadata (32 kB)
+Collecting redis!=6,>=3.5 (from rq->litellm[proxy]>=1.63.6->ii-researcher>=0.1.5->ii-agent==0.1.0)
+  Downloading redis-7.0.0b3-py3-none-any.whl.metadata (10 kB)
+Collecting standard-chunk (from standard-aifc->speechrecognition>=3.14.2->ii-agent==0.1.0)
+  Downloading standard_chunk-3.13.0-py3-none-any.whl.metadata (860 bytes)
+Downloading e2b_code_interpreter-1.2.0b5-py3-none-any.whl (12 kB)
+Downloading e2b-1.2.0b5-py3-none-any.whl (100 kB)
+Downloading rich-13.7.1-py3-none-any.whl (240 kB)
+Downloading httpcore-1.0.9-py3-none-any.whl (78 kB)
+Downloading httpx-0.28.1-py3-none-any.whl (73 kB)
+Downloading protobuf-5.29.5-cp38-abi3-manylinux2014_x86_64.whl (319 kB)
+Downloading uvicorn-0.29.0-py3-none-any.whl (60 kB)
+Downloading alembic-1.17.0-py3-none-any.whl (247 kB)
+Downloading anthropic-0.70.0-py3-none-any.whl (337 kB)
+Downloading anyio-4.11.0-py3-none-any.whl (109 kB)
+Downloading distro-1.9.0-py3-none-any.whl (20 kB)
+Downloading docstring_parser-0.17.0-py3-none-any.whl (36 kB)
+Downloading jiter-0.11.0-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (347 kB)
+Downloading pydantic-2.12.2-py3-none-any.whl (460 kB)
+Downloading pydantic_core-2.41.4-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (2.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 109.8 MB/s  0:00:00
+
+Downloading typing_extensions-4.15.0-py3-none-any.whl (44 kB)
+Downloading annotated_types-0.7.0-py3-none-any.whl (13 kB)
+Downloading google_auth-2.41.1-py2.py3-none-any.whl (221 kB)
+Downloading cachetools-6.2.1-py3-none-any.whl (11 kB)
+Downloading requests-2.32.5-py3-none-any.whl (64 kB)
+Downloading charset_normalizer-3.4.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (153 kB)
+Downloading idna-3.11-py3-none-any.whl (71 kB)
+Downloading rsa-4.9.1-py3-none-any.whl (34 kB)
+Downloading urllib3-2.5.0-py3-none-any.whl (129 kB)
+Downloading attrs-25.4.0-py3-none-any.whl (67 kB)
+Downloading certifi-2025.10.5-py3-none-any.whl (163 kB)
+Downloading click-8.3.0-py3-none-any.whl (107 kB)
+Downloading dataclasses_json-0.6.7-py3-none-any.whl (28 kB)
+Downloading marshmallow-3.26.1-py3-none-any.whl (50 kB)
+Downloading typing_inspect-0.9.0-py3-none-any.whl (8.8 kB)
+Downloading datasets-4.2.0-py3-none-any.whl (506 kB)
+Downloading dill-0.4.0-py3-none-any.whl (119 kB)
+Downloading fsspec-2025.9.0-py3-none-any.whl (199 kB)
+Downloading huggingface_hub-1.0.0rc6-py3-none-any.whl (502 kB)
+Downloading hf_xet-1.1.10-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.2/3.2 MB 133.4 MB/s  0:00:00
+
+Downloading multiprocess-0.70.16-py312-none-any.whl (146 kB)
+Downloading aiohttp-3.13.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (1.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.7/1.7 MB 104.2 MB/s  0:00:00
+
+Downloading multidict-6.7.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (254 kB)
+Downloading yarl-1.22.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (377 kB)
+Downloading aiohappyeyeballs-2.6.1-py3-none-any.whl (15 kB)
+Downloading aiosignal-1.4.0-py3-none-any.whl (7.5 kB)
+Downloading docker-7.1.0-py3-none-any.whl (147 kB)
+Downloading duckduckgo_search-8.1.1-py3-none-any.whl (18 kB)
+Downloading frozenlist-1.8.0-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (234 kB)
+Downloading google_cloud_aiplatform-1.121.0-py2.py3-none-any.whl (8.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.1/8.1 MB 115.7 MB/s  0:00:00
+
+Downloading google_api_core-2.26.0-py3-none-any.whl (162 kB)
+Downloading google_cloud_bigquery-3.38.0-py3-none-any.whl (259 kB)
+Downloading google_cloud_core-2.4.3-py2.py3-none-any.whl (29 kB)
+Downloading google_cloud_resource_manager-1.14.2-py3-none-any.whl (394 kB)
+Downloading google_cloud_storage-2.19.0-py2.py3-none-any.whl (131 kB)
+Downloading google_crc32c-1.7.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (32 kB)
+Downloading google_genai-1.45.0-py3-none-any.whl (238 kB)
+Downloading google_resumable_media-2.7.2-py2.py3-none-any.whl (81 kB)
+Downloading googleapis_common_protos-1.70.0-py3-none-any.whl (294 kB)
+Downloading grpc_google_iam_v1-0.14.3-py3-none-any.whl (32 kB)
+Downloading grpcio-1.76.0rc1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.6/6.6 MB 144.1 MB/s  0:00:00
+
+Downloading grpcio_status-1.71.2-py3-none-any.whl (14 kB)
+Downloading proto_plus-1.26.1-py3-none-any.whl (50 kB)
+Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+Downloading shapely-2.1.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (3.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.1/3.1 MB 124.6 MB/s  0:00:00
+
+Downloading tenacity-9.1.2-py3-none-any.whl (28 kB)
+Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+Downloading httptools-0.7.1-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (478 kB)
+Downloading ii_researcher-0.1.5-py3-none-any.whl (99 kB)
+Downloading baml_py-0.77.0-cp38-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (15.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.1/15.1 MB 44.9 MB/s  0:00:00
+
+Downloading baml_cli-0.1.0-py3-none-any.whl (1.6 kB)
+Downloading bs4-0.0.2-py2.py3-none-any.whl (1.2 kB)
+Downloading clean_text-0.6.0-py3-none-any.whl (11 kB)
+Downloading ftfy-6.3.1-py3-none-any.whl (44 kB)
+Downloading Unidecode-1.4.0-py3-none-any.whl (235 kB)
+Downloading colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Downloading jsonschema-4.25.1-py3-none-any.whl (90 kB)
+Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+Downloading langchain_community-1.0.0a1-py3-none-any.whl (2.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.5/2.5 MB 146.5 MB/s  0:00:00
+
+Downloading httpx_sse-0.4.3-py3-none-any.whl (9.0 kB)
+Downloading langchain_classic-1.0.0a1-py3-none-any.whl (1.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.0/1.0 MB 113.9 MB/s  0:00:00
+
+Downloading langchain_core-1.0.0rc1-py3-none-any.whl (467 kB)
+Downloading jsonpatch-1.33-py2.py3-none-any.whl (12 kB)
+Downloading langchain_text_splitters-1.0.0a1-py3-none-any.whl (34 kB)
+Downloading langsmith-0.4.37-py3-none-any.whl (396 kB)
+Using cached packaging-25.0-py3-none-any.whl (66 kB)
+Downloading pydantic_settings-2.11.0-py3-none-any.whl (48 kB)
+Downloading sqlalchemy-2.0.44-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.3/3.3 MB 113.7 MB/s  0:00:00
+
+Downloading greenlet-3.2.4-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (610 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 610.5/610.5 kB 68.5 MB/s  0:00:00
+
+Downloading jsonpointer-3.0.0-py2.py3-none-any.whl (7.6 kB)
+Downloading langchain_openai-1.0.0a4-py3-none-any.whl (77 kB)
+Downloading openai-2.3.0-py3-none-any.whl (999 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 999.8/999.8 kB 100.8 MB/s  0:00:00
+
+Downloading tiktoken-0.12.0-cp313-cp313-manylinux_2_28_x86_64.whl (1.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.2/1.2 MB 89.7 MB/s  0:00:00
+
+Downloading litellm-1.78.2-py3-none-any.whl (9.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.8/9.8 MB 145.6 MB/s  0:00:00
+
+Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+Downloading fastuuid-0.13.5-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (272 kB)
+Downloading importlib_metadata-8.7.0-py3-none-any.whl (27 kB)
+Downloading boto3-1.36.0-py3-none-any.whl (139 kB)
+Downloading litellm_enterprise-0.1.20-py3-none-any.whl (120 kB)
+Downloading litellm_proxy_extras-0.2.27-py3-none-any.whl (32 kB)
+Downloading APScheduler-3.11.0-py3-none-any.whl (64 kB)
+Downloading azure_identity-1.25.1-py3-none-any.whl (191 kB)
+Downloading azure_storage_blob-12.27.0-py3-none-any.whl (428 kB)
+Downloading botocore-1.36.26-py3-none-any.whl (13.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 13.4/13.4 MB 109.0 MB/s  0:00:00
+
+Downloading fastapi-0.115.14-py3-none-any.whl (95 kB)
+Downloading fastapi_sso-0.16.0-py3-none-any.whl (23 kB)
+Downloading gunicorn-23.0.0-py3-none-any.whl (85 kB)
+Downloading jmespath-1.0.1-py3-none-any.whl (20 kB)
+Downloading mcp-1.12.4-py3-none-any.whl (160 kB)
+Downloading orjson-3.11.3-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (132 kB)
+Downloading polars-1.34.0-py3-none-any.whl (772 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 772.7/772.7 kB 99.1 MB/s  0:00:00
+
+Downloading polars_runtime_32-1.34.0-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (40.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 40.3/40.3 MB 127.2 MB/s  0:00:00
+
+Downloading PyJWT-2.10.1-py3-none-any.whl (22 kB)
+Downloading pynacl-1.6.0-cp38-abi3-manylinux_2_34_x86_64.whl (1.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.4/1.4 MB 161.3 MB/s  0:00:00
+
+Downloading python_multipart-0.0.18-py3-none-any.whl (24 kB)
+Downloading s3transfer-0.11.3-py3-none-any.whl (84 kB)
+Downloading starlette-0.46.2-py3-none-any.whl (72 kB)
+Downloading uvloop-0.21.0-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (4.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.7/4.7 MB 218.9 MB/s  0:00:00
+
+Downloading websockets-13.1-cp313-cp313-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl (164 kB)
+Downloading azure_core-1.36.0-py3-none-any.whl (213 kB)
+Downloading cffi-2.0.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (219 kB)
+Downloading cryptography-46.0.3-cp311-abi3-manylinux_2_34_x86_64.whl (4.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.5/4.5 MB 288.7 MB/s  0:00:00
+
+Downloading isodate-0.7.2-py3-none-any.whl (22 kB)
+Downloading lxml-6.0.2-cp313-cp313-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl (5.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.2/5.2 MB 159.8 MB/s  0:00:00
+
+Downloading mammoth-1.11.0-py2.py3-none-any.whl (54 kB)
+Downloading cobble-0.1.4-py3-none-any.whl (4.0 kB)
+Downloading markdown-3.9-py3-none-any.whl (107 kB)
+Downloading markdown_it_py-4.0.0-py3-none-any.whl (87 kB)
+Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+Downloading markdownify-1.2.0-py3-none-any.whl (15 kB)
+Downloading beautifulsoup4-4.14.2-py3-none-any.whl (106 kB)
+Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+Downloading markupsafe-3.0.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+Downloading msal-1.34.0-py3-none-any.whl (116 kB)
+Downloading msal_extensions-1.3.1-py3-none-any.whl (20 kB)
+Downloading mypy_extensions-1.1.0-py3-none-any.whl (5.0 kB)
+Downloading numpy-2.3.4-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.6/16.6 MB 141.4 MB/s  0:00:00
+
+Downloading oauthlib-3.3.1-py3-none-any.whl (160 kB)
+Downloading pandas-2.3.3-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.3/12.3 MB 193.4 MB/s  0:00:00
+
+Downloading pathvalidate-3.3.1-py3-none-any.whl (24 kB)
+Downloading pdfminer_six-20250506-py3-none-any.whl (5.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.6/5.6 MB 212.7 MB/s  0:00:00
+
+Downloading pexpect-4.9.0-py2.py3-none-any.whl (63 kB)
+Downloading pillow-12.0.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.0/7.0 MB 132.8 MB/s  0:00:00
+
+Downloading playwright-1.55.0-py3-none-manylinux1_x86_64.whl (45.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 45.9/45.9 MB 177.1 MB/s  0:00:00
+
+Downloading pyee-13.0.0-py3-none-any.whl (15 kB)
+Downloading primp-0.15.0-cp38-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.3/3.3 MB 188.1 MB/s  0:00:00
+
+Downloading prompt_toolkit-3.0.52-py3-none-any.whl (391 kB)
+Downloading propcache-0.4.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (204 kB)
+Downloading ptyprocess-0.7.0-py2.py3-none-any.whl (13 kB)
+Downloading puremagic-2.0.0b4-py3-none-any.whl (48 kB)
+Downloading pyarrow-21.0.0-cp313-cp313-manylinux_2_28_x86_64.whl (42.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 42.8/42.8 MB 208.5 MB/s  0:00:00
+
+Downloading pyasn1-0.6.1-py3-none-any.whl (83 kB)
+Downloading pyasn1_modules-0.4.2-py3-none-any.whl (181 kB)
+Downloading email_validator-2.3.0-py3-none-any.whl (35 kB)
+Downloading dnspython-2.8.0-py3-none-any.whl (331 kB)
+Downloading pydub-0.25.1-py2.py3-none-any.whl (32 kB)
+Downloading pymupdf-1.26.5-cp39-abi3-manylinux_2_28_x86_64.whl (24.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 24.1/24.1 MB 127.3 MB/s  0:00:00
+
+Downloading pytest-8.4.2-py3-none-any.whl (365 kB)
+Using cached pluggy-1.6.0-py3-none-any.whl (20 kB)
+Downloading iniconfig-2.1.0-py3-none-any.whl (6.0 kB)
+Downloading python_dotenv-1.1.1-py3-none-any.whl (20 kB)
+Downloading python_pptx-1.0.2-py3-none-any.whl (472 kB)
+Downloading pytz-2025.2-py2.py3-none-any.whl (509 kB)
+Downloading readability_lxml-0.8.4.1-py3-none-any.whl (19 kB)
+Downloading referencing-0.37.0-py3-none-any.whl (26 kB)
+Downloading regex-2025.9.18-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (802 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 802.1/802.1 kB 94.2 MB/s  0:00:00
+
+Downloading requests_toolbelt-1.0.0-py2.py3-none-any.whl (54 kB)
+Downloading rpds_py-0.27.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (386 kB)
+Downloading sniffio-1.3.1-py3-none-any.whl (10 kB)
+Downloading soupsieve-2.8-py3-none-any.whl (36 kB)
+Downloading speechrecognition-3.14.3-py3-none-any.whl (32.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 32.9/32.9 MB 162.5 MB/s  0:00:00
+
+Downloading sse_starlette-3.0.2-py3-none-any.whl (11 kB)
+Downloading tavily_python-0.7.12-py3-none-any.whl (15 kB)
+Downloading termcolor-3.1.0-py3-none-any.whl (7.7 kB)
+Downloading tqdm-4.67.1-py3-none-any.whl (78 kB)
+Downloading typing_inspection-0.4.2-py3-none-any.whl (14 kB)
+Downloading tzdata-2025.2-py2.py3-none-any.whl (347 kB)
+Downloading tzlocal-5.3.1-py3-none-any.whl (18 kB)
+Downloading watchfiles-1.1.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (456 kB)
+Downloading xlsxwriter-3.2.9-py3-none-any.whl (175 kB)
+Downloading youtube_transcript_api-1.2.3-py3-none-any.whl (485 kB)
+Downloading defusedxml-0.7.1-py2.py3-none-any.whl (25 kB)
+Downloading yt_dlp-2025.10.15.232824.dev0-py3-none-any.whl (3.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.2/3.2 MB 89.8 MB/s  0:00:00
+
+Downloading zipp-3.23.0-py3-none-any.whl (10 kB)
+Downloading zstandard-0.25.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (5.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.5/5.5 MB 232.2 MB/s  0:00:00
+
+Downloading audioop_lts-0.2.2-cp313-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (85 kB)
+Downloading backoff-2.2.1-py3-none-any.whl (15 kB)
+Downloading chardet-5.2.0-py3-none-any.whl (199 kB)
+Downloading cssselect-1.3.0-py3-none-any.whl (18 kB)
+Downloading filelock-3.20.0-py3-none-any.whl (16 kB)
+Downloading lxml_html_clean-0.4.3-py3-none-any.whl (14 kB)
+Downloading mako-1.3.10-py3-none-any.whl (78 kB)
+Downloading pycparser-2.23-py3-none-any.whl (118 kB)
+Downloading rq-2.6.0-py3-none-any.whl (112 kB)
+Downloading redis-7.0.0b3-py3-none-any.whl (336 kB)
+Downloading croniter-6.0.0-py2.py3-none-any.whl (25 kB)
+Downloading standard_aifc-3.13.0-py3-none-any.whl (10 kB)
+Downloading standard_chunk-3.13.0-py3-none-any.whl (4.9 kB)
+Downloading tokenizers-0.22.1-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.3/3.3 MB 271.2 MB/s  0:00:00
+
+Downloading typer_slim-0.19.2-py3-none-any.whl (46 kB)
+Downloading wcwidth-0.2.14-py2.py3-none-any.whl (37 kB)
+Downloading xxhash-3.6.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (193 kB)
+Building wheels for collected packages: ii-agent, emoji
+  Building editable for ii-agent (pyproject.toml): started
+  Building editable for ii-agent (pyproject.toml): finished with status 'done'
+  Created wheel for ii-agent: filename=ii_agent-0.1.0-py3-none-any.whl size=9968 sha256=608bb933cf7c9a497ef1384de5e11ef12fa06d3671126f02b6e6c89cd5281af3
+  Stored in directory: /tmp/pip-ephem-wheel-cache-63xa4018/wheels/bc/5e/68/a9184942e18dc0c23a13f0a1bb35f37a2e66637956a4dbcbff
+  DEPRECATION: Building 'emoji' using the legacy setup.py bdist_wheel mechanism, which will be removed in a future version. pip 25.3 will enforce this behaviour change. A possible replacement is to use the standardized build interface by setting the `--use-pep517` option, (possibly combined with `--no-build-isolation`), or adding a `pyproject.toml` file to the source tree of 'emoji'. Discussion can be found at https://github.com/pypa/pip/issues/6334
+  Building wheel for emoji (setup.py): started
+  Building wheel for emoji (setup.py): finished with status 'done'
+  Created wheel for emoji: filename=emoji-1.7.0-py3-none-any.whl size=171113 sha256=e74a5c61861ef1741e106c5a32d7c7501be580ccb1fea197b2529461025f8bbb
+  Stored in directory: /home/ubuntu/.cache/pip/wheels/d3/57/0a/7c2016fa9e21548fec86eca8073b2f8d6d5db244c9ec06c1d9
+Successfully built ii-agent emoji
+Installing collected packages: standard-chunk, pytz, pydub, ptyprocess, emoji, baml-py, zstandard, zipp, yt-dlp, xxhash, XlsxWriter, websockets, wcwidth, uvloop, urllib3, unidecode, tzlocal, tzdata, typing-extensions, tqdm, termcolor, tenacity, soupsieve, sniffio, six, rpds-py, regex, redis, python-multipart, python-dotenv, pymupdf, PyJWT, pycparser, pyasn1, pyarrow, puremagic, protobuf, propcache, primp, polars-runtime-32, pluggy, pillow, pexpect, pathvalidate, packaging, orjson, oauthlib, numpy, mypy-extensions, multidict, mdurl, MarkupSafe, markdown, lxml, litellm-proxy-extras, litellm-enterprise, jsonpointer, jmespath, jiter, isodate, iniconfig, idna, httpx-sse, httptools, hf-xet, h11, greenlet, google-crc32c, fsspec, frozenlist, filelock, fastuuid, docstring-parser, dnspython, distro, dill, defusedxml, cssselect, colorama, cobble, click, charset_normalizer, chardet, certifi, cachetools, baml-cli, backoff, audioop-lts, attrs, annotated-types, aiohappyeyeballs, yarl, uvicorn, typing-inspection, typing-inspect, typer-slim, standard-aifc, sqlalchemy, shapely, rsa, requests, referencing, python-pptx, python-dateutil, pytest, pyee, pydantic-core, pyasn1-modules, proto-plus, prompt-toolkit, polars, multiprocess, marshmallow, markdown-it-py, mammoth, Mako, lxml_html_clean, jsonpatch, jinja2, importlib-metadata, httpcore, gunicorn, grpcio, googleapis-common-protos, google-resumable-media, ftfy, email-validator, duckduckgo-search, cffi, beautifulsoup4, apscheduler, anyio, aiosignal, youtube-transcript-api, watchfiles, tiktoken, starlette, sse-starlette, speechrecognition, rich, requests-toolbelt, pynacl, pydantic, playwright, pandas, markdownify, jsonschema-specifications, httpx, grpcio-status, google-auth, docker, dataclasses-json, cryptography, croniter, clean-text, bs4, botocore, azure-core, alembic, aiohttp, tavily-python, s3transfer, rq, readability-lxml, pydantic-settings, pdfminer-six, openai, langsmith, jsonschema, huggingface-hub, grpc-google-iam-v1, google-genai, google-api-core, fastapi, e2b, azure-storage-blob, anthropic, tokenizers, msal, mcp, langchain-core, google-cloud-core, fastapi-sso, e2b-code-interpreter, datasets, boto3, msal-extensions, litellm, langchain-text-splitters, langchain-openai, google-cloud-storage, google-cloud-resource-manager, google-cloud-bigquery, langchain-classic, google-cloud-aiplatform, azure-identity, langchain-community, ii-researcher, ii-agent
+
+
+Successfully installed Mako-1.3.10 MarkupSafe-3.0.3 PyJWT-2.10.1 XlsxWriter-3.2.9 aiohappyeyeballs-2.6.1 aiohttp-3.13.0 aiosignal-1.4.0 alembic-1.17.0 annotated-types-0.7.0 anthropic-0.70.0 anyio-4.11.0 apscheduler-3.11.0 attrs-25.4.0 audioop-lts-0.2.2 azure-core-1.36.0 azure-identity-1.25.1 azure-storage-blob-12.27.0 backoff-2.2.1 baml-cli-0.1.0 baml-py-0.77.0 beautifulsoup4-4.14.2 boto3-1.36.0 botocore-1.36.26 bs4-0.0.2 cachetools-6.2.1 certifi-2025.10.5 cffi-2.0.0 chardet-5.2.0 charset_normalizer-3.4.4 clean-text-0.6.0 click-8.3.0 cobble-0.1.4 colorama-0.4.6 croniter-6.0.0 cryptography-46.0.3 cssselect-1.3.0 dataclasses-json-0.6.7 datasets-4.2.0 defusedxml-0.7.1 dill-0.4.0 distro-1.9.0 dnspython-2.8.0 docker-7.1.0 docstring-parser-0.17.0 duckduckgo-search-8.1.1 e2b-1.2.0b5 e2b-code-interpreter-1.2.0b5 email-validator-2.3.0 emoji-1.7.0 fastapi-0.115.14 fastapi-sso-0.16.0 fastuuid-0.13.5 filelock-3.20.0 frozenlist-1.8.0 fsspec-2025.9.0 ftfy-6.3.1 google-api-core-2.26.0 google-auth-2.41.1 google-cloud-aiplatform-1.121.0 google-cloud-bigquery-3.38.0 google-cloud-core-2.4.3 google-cloud-resource-manager-1.14.2 google-cloud-storage-2.19.0 google-crc32c-1.7.1 google-genai-1.45.0 google-resumable-media-2.7.2 googleapis-common-protos-1.70.0 greenlet-3.2.4 grpc-google-iam-v1-0.14.3 grpcio-1.76.0rc1 grpcio-status-1.71.2 gunicorn-23.0.0 h11-0.16.0 hf-xet-1.1.10 httpcore-1.0.9 httptools-0.7.1 httpx-0.28.1 httpx-sse-0.4.3 huggingface-hub-1.0.0rc6 idna-3.11 ii-agent-0.1.0 ii-researcher-0.1.5 importlib-metadata-8.7.0 iniconfig-2.1.0 isodate-0.7.2 jinja2-3.1.6 jiter-0.11.0 jmespath-1.0.1 jsonpatch-1.33 jsonpointer-3.0.0 jsonschema-4.25.1 jsonschema-specifications-2025.9.1 langchain-classic-1.0.0a1 langchain-community-1.0.0a1 langchain-core-1.0.0rc1 langchain-openai-1.0.0a4 langchain-text-splitters-1.0.0a1 langsmith-0.4.37 litellm-1.78.2 litellm-enterprise-0.1.20 litellm-proxy-extras-0.2.27 lxml-6.0.2 lxml_html_clean-0.4.3 mammoth-1.11.0 markdown-3.9 markdown-it-py-4.0.0 markdownify-1.2.0 marshmallow-3.26.1 mcp-1.12.4 mdurl-0.1.2 msal-1.34.0 msal-extensions-1.3.1 multidict-6.7.0 multiprocess-0.70.16 mypy-extensions-1.1.0 numpy-2.3.4 oauthlib-3.3.1 openai-2.3.0 orjson-3.11.3 packaging-25.0 pandas-2.3.3 pathvalidate-3.3.1 pdfminer-six-20250506 pexpect-4.9.0 pillow-12.0.0 playwright-1.55.0 pluggy-1.6.0 polars-1.34.0 polars-runtime-32-1.34.0 primp-0.15.0 prompt-toolkit-3.0.52 propcache-0.4.1 proto-plus-1.26.1 protobuf-5.29.5 ptyprocess-0.7.0 puremagic-2.0.0b4 pyarrow-21.0.0 pyasn1-0.6.1 pyasn1-modules-0.4.2 pycparser-2.23 pydantic-2.12.2 pydantic-core-2.41.4 pydantic-settings-2.11.0 pydub-0.25.1 pyee-13.0.0 pymupdf-1.26.5 pynacl-1.6.0 pytest-8.4.2 python-dateutil-2.9.0.post0 python-dotenv-1.1.1 python-multipart-0.0.18 python-pptx-1.0.2 pytz-2025.2 readability-lxml-0.8.4.1 redis-7.0.0b3 referencing-0.37.0 regex-2025.9.18 requests-2.32.5 requests-toolbelt-1.0.0 rich-13.7.1 rpds-py-0.27.1 rq-2.6.0 rsa-4.9.1 s3transfer-0.11.3 shapely-2.1.2 six-1.17.0 sniffio-1.3.1 soupsieve-2.8 speechrecognition-3.14.3 sqlalchemy-2.0.44 sse-starlette-3.0.2 standard-aifc-3.13.0 standard-chunk-3.13.0 starlette-0.46.2 tavily-python-0.7.12 tenacity-9.1.2 termcolor-3.1.0 tiktoken-0.12.0 tokenizers-0.22.1 tqdm-4.67.1 typer-slim-0.19.2 typing-extensions-4.15.0 typing-inspect-0.9.0 typing-inspection-0.4.2 tzdata-2025.2 tzlocal-5.3.1 unidecode-1.4.0 urllib3-2.5.0 uvicorn-0.29.0 uvloop-0.21.0 watchfiles-1.1.1 wcwidth-0.2.14 websockets-13.1 xxhash-3.6.0 yarl-1.22.0 youtube-transcript-api-1.2.3 yt-dlp-2025.10.15.232824.dev0 zipp-3.23.0 zstandard-0.25.0
+Defaulting to user installation because normal site-packages is not writeable
+Collecting pytest-asyncio
+  Downloading pytest_asyncio-1.2.0-py3-none-any.whl.metadata (4.1 kB)
+Requirement already satisfied: pytest<9,>=8.2 in /home/ubuntu/.local/lib/python3.13/site-packages (from pytest-asyncio) (8.4.2)
+Requirement already satisfied: iniconfig>=1 in /home/ubuntu/.local/lib/python3.13/site-packages (from pytest<9,>=8.2->pytest-asyncio) (2.1.0)
+Requirement already satisfied: packaging>=20 in /home/ubuntu/.local/lib/python3.13/site-packages (from pytest<9,>=8.2->pytest-asyncio) (25.0)
+Requirement already satisfied: pluggy<2,>=1.5 in /home/ubuntu/.local/lib/python3.13/site-packages (from pytest<9,>=8.2->pytest-asyncio) (1.6.0)
+Requirement already satisfied: pygments>=2.7.2 in /usr/lib/python3/dist-packages (from pytest<9,>=8.2->pytest-asyncio) (2.18.0)
+Downloading pytest_asyncio-1.2.0-py3-none-any.whl (15 kB)
+Installing collected packages: pytest-asyncio
+Successfully installed pytest-asyncio-1.2.0
+
+==================================== ERRORS ====================================
+________________ ERROR collecting tests/tools/test_bash_tool.py ________________
+/home/ubuntu/.local/lib/python3.13/site-packages/sqlalchemy/engine/base.py:143: in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+/home/ubuntu/.local/lib/python3.13/site-packages/sqlalchemy/engine/base.py:3301: in raw_connection
+    return self.pool.connect()
+           ^^^^^^^^^^^^^^^^^^^
+/home/ubuntu/.local/lib/python3.13/site-packages/sqlalchemy/pool/base.py:447: in connect
+    return _ConnectionFairy._checkout(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/home/ubuntu/.local/lib/python3.13/site-packages/sqlalchemy/pool/base.py:1264: in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/home/ubuntu/.local/lib/python3.13/site-packages/sqlalchemy/pool/base.py:711: in checkout
+    rec = pool._do_get()
+          ^^^^^^^^^^^^^^
+/home/ubuntu/.local/lib/python3.13/site-packages/sqlalchemy/pool/impl.py:306: in _do_get
+    return self._create_connection()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+/home/ubuntu/.local/lib/python3.13/site-packages/sqlalchemy/pool/base.py:388: in _create_connection
+    return _ConnectionRecord(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+/home/ubuntu/.local/lib/python3.13/site-packages/sqlalchemy/pool/base.py:673: in __init__
+    self.__connect()
+/home/ubuntu/.local/lib/python3.13/site-packages/sqlalchemy/pool/base.py:899: in __connect
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+/home/ubuntu/.local/lib/python3.13/site-packages/sqlalchemy/util/langhelpers.py:224: in __exit__
+    raise exc_value.with_traceback(exc_tb)
+/home/ubuntu/.local/lib/python3.13/site-packages/sqlalchemy/pool/base.py:895: in __connect
+    self.dbapi_connection = connection = pool._invoke_creator(self)
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+/home/ubuntu/.local/lib/python3.13/site-packages/sqlalchemy/engine/create.py:661: in connect
+    return dialect.connect(*cargs, **cparams)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/home/ubuntu/.local/lib/python3.13/site-packages/sqlalchemy/engine/default.py:629: in connect
+    return self.loaded_dbapi.connect(*cargs, **cparams)  # type: ignore[no-any-return]  # NOQA: E501
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   sqlite3.OperationalError: unable to open database file
+
+The above exception was the direct cause of the following exception:
+tests/tools/test_bash_tool.py:13: in <module>
+    from ii_agent.tools.base import ToolImplOutput
+src/ii_agent/tools/__init__.py:2: in <module>
+    from ii_agent.tools.str_replace_tool_relative import StrReplaceEditorTool
+src/ii_agent/tools/str_replace_tool_relative.py:8: in <module>
+    from ii_agent.utils.workspace_manager import WorkspaceManager
+src/ii_agent/utils/workspace_manager.py:4: in <module>
+    from ii_agent.sandbox.config import SandboxSettings
+src/ii_agent/sandbox/__init__.py:3: in <module>
+    from .e2b_sandbox import E2BSandbox
+src/ii_agent/sandbox/e2b_sandbox.py:7: in <module>
+    from ii_agent.db.manager import Sessions
+src/ii_agent/db/manager.py:30: in <module>
+    run_migrations()
+src/ii_agent/db/manager.py:23: in run_migrations
+    command.upgrade(alembic_cfg, "head")
+/home/ubuntu/.local/lib/python3.13/site-packages/alembic/command.py:483: in upgrade
+    script.run_env()
+/home/ubuntu/.local/lib/python3.13/site-packages/alembic/script/base.py:545: in run_env
+    util.load_python_file(self.dir, "env.py")
+/home/ubuntu/.local/lib/python3.13/site-packages/alembic/util/pyfiles.py:116: in load_python_file
+    module = load_module_py(module_id, path)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/home/ubuntu/.local/lib/python3.13/site-packages/alembic/util/pyfiles.py:136: in load_module_py
+    spec.loader.exec_module(module)  # type: ignore
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/ii_agent/migrations/env.py:84: in <module>
+    run_migrations_online()
+src/ii_agent/migrations/env.py:72: in run_migrations_online
+    with connectable.connect() as connection:
+         ^^^^^^^^^^^^^^^^^^^^^
+/home/ubuntu/.local/lib/python3.13/site-packages/sqlalchemy/engine/base.py:3277: in connect
+    return self._connection_cls(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+/home/ubuntu/.local/lib/python3.13/site-packages/sqlalchemy/engine/base.py:145: in __init__
+    Connection._handle_dbapi_exception_noconnection(
+/home/ubuntu/.local/lib/python3.13/site-packages/sqlalchemy/engine/base.py:2440: in _handle_dbapi_exception_noconnection
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+/home/ubuntu/.local/lib/python3.13/site-packages/sqlalchemy/engine/base.py:143: in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+/home/ubuntu/.local/lib/python3.13/site-packages/sqlalchemy/engine/base.py:3301: in raw_connection
+    return self.pool.connect()
+           ^^^^^^^^^^^^^^^^^^^
+/home/ubuntu/.local/lib/python3.13/site-packages/sqlalchemy/pool/base.py:447: in connect
+    return _ConnectionFairy._checkout(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/home/ubuntu/.local/lib/python3.13/site-packages/sqlalchemy/pool/base.py:1264: in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/home/ubuntu/.local/lib/python3.13/site-packages/sqlalchemy/pool/base.py:711: in checkout
+    rec = pool._do_get()
+          ^^^^^^^^^^^^^^
+/home/ubuntu/.local/lib/python3.13/site-packages/sqlalchemy/pool/impl.py:306: in _do_get
+    return self._create_connection()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+/home/ubuntu/.local/lib/python3.13/site-packages/sqlalchemy/pool/base.py:388: in _create_connection
+    return _ConnectionRecord(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+/home/ubuntu/.local/lib/python3.13/site-packages/sqlalchemy/pool/base.py:673: in __init__
+    self.__connect()
+/home/ubuntu/.local/lib/python3.13/site-packages/sqlalchemy/pool/base.py:899: in __connect
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+/home/ubuntu/.local/lib/python3.13/site-packages/sqlalchemy/util/langhelpers.py:224: in __exit__
+    raise exc_value.with_traceback(exc_tb)
+/home/ubuntu/.local/lib/python3.13/site-packages/sqlalchemy/pool/base.py:895: in __connect
+    self.dbapi_connection = connection = pool._invoke_creator(self)
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+/home/ubuntu/.local/lib/python3.13/site-packages/sqlalchemy/engine/create.py:661: in connect
+    return dialect.connect(*cargs, **cparams)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/home/ubuntu/.local/lib/python3.13/site-packages/sqlalchemy/engine/default.py:629: in connect
+    return self.loaded_dbapi.connect(*cargs, **cparams)  # type: ignore[no-any-return]  # NOQA: E501
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) unable to open database file
+E   (Background on this error at: https://sqlalche.me/e/20/e3q8)
+=============================== warnings summary ===============================
+<frozen importlib._bootstrap>:488
+<frozen importlib._bootstrap>:488
+  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+
+<frozen importlib._bootstrap>:488
+<frozen importlib._bootstrap>:488
+  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+
+<frozen importlib._bootstrap>:488
+  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+ERROR tests/tools/test_bash_tool.py - sqlalchemy.exc.OperationalError: (sqlit...
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+5 warnings, 1 error in 3.15s
+<sys>:0: DeprecationWarning: builtin type swigvarlink has no __module__ attribute

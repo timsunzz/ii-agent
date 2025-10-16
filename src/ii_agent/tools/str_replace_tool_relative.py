@@ -18,7 +18,9 @@ import logging
 
 from ii_agent.tools.clients.str_replace_client import (
     StrReplaceClient,
+    LocalStrReplaceClient,
 )
+from ii_agent.core.config.client_config import ClientConfig
 
 logger = logging.getLogger(__name__)
 
@@ -104,12 +106,31 @@ Notes for using the `str_replace` command:\n
         self,
         workspace_manager: WorkspaceManager,
         message_queue: Queue | None = None,
-        str_replace_client: StrReplaceClient = None,
+        str_replace_client: StrReplaceClient | None = None,
+        *,
+        ignore_indentation_for_str_replace: bool = False,
+        expand_tabs: bool = False,
     ):
         super().__init__()
         self.workspace_manager = workspace_manager
         self.message_queue = message_queue
-        self.str_replace_client = str_replace_client
+        # Provide a sensible default client for local usage (esp. tests)
+        if str_replace_client is None:
+            try:
+                cwd = str(self.workspace_manager.root_path())
+            except Exception:
+                cwd = None
+            self.str_replace_client = LocalStrReplaceClient(
+                ClientConfig(
+                    server_url=None,
+                    timeout=600.0,
+                    ignore_indentation_for_str_replace=ignore_indentation_for_str_replace,
+                    expand_tabs=expand_tabs,
+                    cwd=cwd,
+                )
+            )
+        else:
+            self.str_replace_client = str_replace_client
 
     async def run_impl(
         self,

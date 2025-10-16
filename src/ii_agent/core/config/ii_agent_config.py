@@ -27,7 +27,8 @@ class IIAgentConfig(BaseSettings):
         env_file=".env", env_file_encoding="utf-8", extra="ignore"
     )
     file_store: str = Field(default="local")
-    file_store_path: str = Field(default="/.ii_agent")
+    # Use a writable per-user default path; root-level "/.ii_agent" breaks in non-root envs
+    file_store_path: str = Field(default="~/.ii_agent")
     host_workspace_path: str = Field(default="~/.ii_agent/workspace")
     use_container_workspace: WorkSpaceMode = Field(default=WorkSpaceMode.DOCKER)
     minimize_stdout_logs: bool = False
@@ -38,10 +39,16 @@ class IIAgentConfig(BaseSettings):
 
     @model_validator(mode="after")
     def set_database_url(self) -> "IIAgentConfig":
+        # Ensure the base storage directory exists before any DB connections/migrations
+        base_path = os.path.expanduser(self.file_store_path)
+        try:
+            os.makedirs(base_path, exist_ok=True)
+        except Exception:
+            # If creation fails, leave as-is; downstream will raise a clearer error
+            pass
+
         if self.database_url is None:
-            self.database_url = (
-                f"sqlite:///{os.path.expanduser(self.file_store_path)}/ii_agent.db"
-            )
+            self.database_url = f"sqlite:///{base_path}/ii_agent.db"
 
         return self
 
